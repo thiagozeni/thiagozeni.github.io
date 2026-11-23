@@ -1,5 +1,22 @@
 [
   {
+    "stamp": "2026-11-23",
+    "previousStamp": "2026-11-16",
+    "summary": {
+      "newModels": 0,
+      "scoreChanges": 1,
+      "newMedia": 3,
+      "newNews": 0
+    },
+    "newModels": [],
+    "scoreChanges": [
+      {
+        "rank": 46,
+        "delta": 0.14
+      }
+    ]
+  },
+  {
     "stamp": "2026-11-16",
     "previousStamp": "2026-11-12",
     "summary": {

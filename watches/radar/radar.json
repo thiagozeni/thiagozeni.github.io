@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-16",
+  "updatedAt": "2026-11-23",
   "items": [
     {
       "id": "2026-11-16-rich-vs-vsf-gmt",
@@ -134,6 +134,50 @@
       ]
     },
     {
+      "id": "2026-11-14-umi-5711",
+      "date": "2026-11-14",
+      "kind": "comparativo",
+      "tone": "negativo",
+      "brand": "Patek Philippe",
+      "model": "Nautilus 5711/1A",
+      "factory": "Umi",
+      "title": "Umi 5711 é basicamente a PPF com 330 free-sprung, por preço bem maior",
+      "summary": "Segundo o review, a Umi (mesma equipe da PPF) só troca o calibre 330 por uma versão free-sprung com pesos no balanço. O mostrador e as gravações do movimento não melhoraram e as gravações seguem rasas. Os chifres são mais angulosos (mais próximos do genuíno) e a fonte da data é mais grossa que a da PPF.",
+      "catalogRank": null,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://www.wristwatchspot.com/2026/11/14/umi-factory-replica-patek-philippe-nautilus-5711/",
+          "title": "Umi Factory Replica Patek Philippe Nautilus 5711",
+          "site": "wristwatchspot.com",
+          "type": "blog",
+          "bias": "enthusiast"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-14-ddf-pausa",
+      "date": "2026-11-14",
+      "kind": "fabrica",
+      "tone": "negativo",
+      "brand": "",
+      "model": "",
+      "factory": "DDF",
+      "title": "DDF relatada como fechada e sem aceitar pedidos",
+      "summary": "O wristwatchspot diz que a DDF 'tem alguns problemas' e está fechada no momento, sem aceitar encomendas. Isso afeta a disponibilidade da sua linha Nautilus/Aquanaut.",
+      "catalogRank": null,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://www.wristwatchspot.com/2026/11/14/umi-factory-replica-patek-philippe-nautilus-5711/",
+          "title": "Umi Factory Replica Patek Philippe Nautilus 5711",
+          "site": "wristwatchspot.com",
+          "type": "blog",
+          "bias": "enthusiast"
+        }
+      ]
+    },
+    {
       "id": "2026-11-14-arf-126710blro-dead-on-arrival",
       "date": "2026-11-14",
       "kind": "defeito",
@@ -180,50 +224,6 @@
           "title": "ARF 126613LN - TT Black Dial Sub",
           "site": "forum.replica-watch.info",
           "type": "forum",
-          "bias": "enthusiast"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-14-umi-5711-vs-ppf",
-      "date": "2026-11-14",
-      "kind": "comparativo",
-      "tone": "negativo",
-      "brand": "Patek Philippe",
-      "model": "Nautilus 5711/1A",
-      "factory": "Umi vs PPF",
-      "title": "Umi 5711 é basicamente o PPF com balanço free-sprung",
-      "summary": "Segundo o blog, a Umi (mesma equipe da PPF) pegou o 5711 da PPF e trocou o movimento por um 330 com balanço free-sprung com pesos. As diferenças visíveis são só a fonte da data mais grossa e as alças mais angulosas, e as gravações do movimento continuam rasas e pouco nítidas.",
-      "catalogRank": null,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://www.wristwatchspot.com/2026/11/14/umi-factory-replica-patek-philippe-nautilus-5711/",
-          "title": "Umi Factory Replica Patek Philippe Nautilus 5711",
-          "site": "wristwatchspot.com",
-          "type": "blog",
-          "bias": "enthusiast"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-14-ddf-closed",
-      "date": "2026-11-14",
-      "kind": "fabrica",
-      "tone": "negativo",
-      "brand": "",
-      "model": "",
-      "factory": "DDF",
-      "title": "DDF está fechada e não aceita pedidos",
-      "summary": "O wristwatchspot afirma que a DDF \"tem alguns problemas\" e que no momento está fechada, sem aceitar pedidos. O motivo não é detalhado.",
-      "catalogRank": null,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://www.wristwatchspot.com/2026/11/14/umi-factory-replica-patek-philippe-nautilus-5711/",
-          "title": "Umi Factory Replica Patek Philippe Nautilus 5711",
-          "site": "wristwatchspot.com",
-          "type": "blog",
           "bias": "enthusiast"
         }
       ]
@@ -3586,57 +3586,6 @@
           "url": "https://www.susanreviews.com/2026/08/31/ddf-nautilus-5711/",
           "title": "DDF Nautilus 5711",
           "site": "susanreviews.com",
-          "type": "blog",
-          "bias": "enthusiast"
-        }
-      ]
-    },
-    {
-      "id": "2026-08-28-vsf-free-sprung-vs-qf-rich",
-      "date": "2026-08-28",
-      "kind": "comparativo",
-      "tone": "negativo",
-      "brand": "Rolex",
-      "model": "calibres 3235/4131 free-sprung",
-      "factory": "VSF × QF × Rich",
-      "title": "No free-sprung, VSF fica atrás de QF e Rich",
-      "summary": "Os 4131 e 3235 free-sprung de QF e Rich têm pesos de regulagem no balanço e ficam visualmente quase iguais ao genuíno. O da VS não tem pesos e mostra diferença clara, o que tira da VS a vantagem que ela tinha nos movimentos.",
-      "catalogRank": null,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://www.wristwatchspot.com/2026/08/28/vs-factory-free-sprung-watches-review/",
-          "title": "VS Factory Free-Sprung Watches Review",
-          "site": "wristwatchspot.com",
-          "type": "blog",
-          "bias": "enthusiast"
-        }
-      ]
-    },
-    {
-      "id": "2026-08-24-vsf-3235-regulador-escondido",
-      "date": "2026-08-24",
-      "kind": "defeito",
-      "tone": "negativo",
-      "brand": "Rolex",
-      "model": "Yacht-Master 226627 (Titânio) e Datejust com 3235 'free-sprung'",
-      "factory": "VSF",
-      "title": "3235 'free-sprung' da VSF esconde o regulador sob a ponte do balanço",
-      "summary": "Ao remover a ponte do balanço do novo 3235 da VS (usado primeiro no Yacht-Master de titânio e depois no Datejust), aparece um regulador escondido. Não é um free-sprung de verdade. Os dois blogs chamam a solução de enganosa e sem sentido pelo preço extra.",
-      "catalogRank": 47,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://www.susanreviews.com/2026/08/24/what-will-be-the-next-move-of-vs/",
-          "title": "What will be the next move of VS?",
-          "site": "susanreviews.com",
-          "type": "blog",
-          "bias": "enthusiast"
-        },
-        {
-          "url": "https://www.wristwatchspot.com/2026/08/28/vs-factory-free-sprung-watches-review/",
-          "title": "VS Factory Free-Sprung Watches Review",
-          "site": "wristwatchspot.com",
           "type": "blog",
           "bias": "enthusiast"
         }

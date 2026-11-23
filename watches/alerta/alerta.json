@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-16",
+  "updatedAt": "2026-11-23",
   "items": [
     {
       "key": "rolex|134300",
@@ -88,6 +88,36 @@
       ]
     },
     {
+      "key": "rolex|126003",
+      "brand": "Rolex",
+      "ref": "126003",
+      "label": "Rolex Oyster Perpetual 36 Yellow Rolesor",
+      "factories": [
+        "Clean",
+        "QF",
+        "VSF"
+      ],
+      "stores": 4,
+      "reasons": [
+        "genuino",
+        "lojas"
+      ],
+      "genuine": {
+        "name": "Oyster Perpetual 36 Yellow Rolesor",
+        "released": "2026-04"
+      },
+      "radarIds": [],
+      "firstSeen": "2026-10-09",
+      "lastSignal": "2026-11-23",
+      "status": "observacao",
+      "catalogRank": null,
+      "photos": [
+        "/media/alerta/al-126003-tk-1.jpg",
+        "/media/alerta/al-126003-py-2.jpg",
+        "/media/alerta/al-126003-py-3.jpg"
+      ]
+    },
+    {
       "key": "rolex|127336",
       "brand": "Rolex",
       "ref": "127336",
@@ -114,36 +144,6 @@
         "/media/alerta/al-127336-lcw-2.jpg",
         "/media/alerta/al-127336-ul-3.jpg",
         "/media/alerta/al-127336-ul-4.jpg"
-      ]
-    },
-    {
-      "key": "rolex|126003",
-      "brand": "Rolex",
-      "ref": "126003",
-      "label": "Rolex Oyster Perpetual 36 Yellow Rolesor",
-      "factories": [
-        "Clean",
-        "QF",
-        "VSF"
-      ],
-      "stores": 3,
-      "reasons": [
-        "genuino",
-        "lojas"
-      ],
-      "genuine": {
-        "name": "Oyster Perpetual 36 Yellow Rolesor",
-        "released": "2026-04"
-      },
-      "radarIds": [],
-      "firstSeen": "2026-10-09",
-      "lastSignal": "2026-10-26",
-      "status": "observacao",
-      "catalogRank": null,
-      "photos": [
-        "/media/alerta/al-126003-tk-1.jpg",
-        "/media/alerta/al-126003-py-2.jpg",
-        "/media/alerta/al-126003-py-3.jpg"
       ]
     },
     {
@@ -466,6 +466,7 @@
       "ref": "126234",
       "label": "Rolex DateJust 36 SS 126234 Silver Diamonds Roman Dial",
       "factories": [
+        "ARF",
         "VSF"
       ],
       "stores": 5,
@@ -712,6 +713,24 @@
       ]
     },
     {
+      "key": "rolex|278273",
+      "brand": "Rolex",
+      "ref": "278273",
+      "label": "Rolex DateJust 31 278273 SS/YG XRF Green Stick Dial",
+      "factories": [],
+      "stores": 2,
+      "reasons": [
+        "lojas"
+      ],
+      "genuine": null,
+      "radarIds": [],
+      "firstSeen": "2026-11-09",
+      "lastSignal": "2026-11-23",
+      "status": "observacao",
+      "catalogRank": null,
+      "photos": []
+    },
+    {
       "key": "rolex|126518",
       "brand": "Rolex",
       "ref": "126518",
@@ -729,7 +748,9 @@
       "lastSignal": "2026-11-16",
       "status": "observacao",
       "catalogRank": null,
-      "photos": []
+      "photos": [
+        "/media/alerta/al-126518-tk-2.jpg"
+      ]
     },
     {
       "key": "rolex|126680",
@@ -1054,32 +1075,6 @@
       "status": "observacao",
       "catalogRank": null,
       "photos": []
-    },
-    {
-      "key": "audemarspiguet|15300",
-      "brand": "Audemars Piguet",
-      "ref": "15300",
-      "label": "Audemars Piguet Royal Oak 15300 (39mm)",
-      "factories": [
-        "ZF"
-      ],
-      "stores": 0,
-      "reasons": [
-        "radar"
-      ],
-      "genuine": null,
-      "radarIds": [
-        "2026-10-03-zf-15300",
-        "2026-09-25-zf-15300"
-      ],
-      "firstSeen": "2026-10-09",
-      "lastSignal": "2026-10-09",
-      "status": "graduado",
-      "catalogRank": 151,
-      "photos": [
-        "/media/alerta/al-15300-py-1.jpg",
-        "/media/alerta/al-15300-py-2.jpg"
-      ]
     }
   ]
 }
