@@ -1,6 +1,164 @@
 {
-  "generatedAt": "2026-11-23T21:15:32.617Z",
+  "generatedAt": "2026-11-30T22:18:28.841Z",
   "runs": [
+    {
+      "stamp": "2026-11-30",
+      "startedAt": "2026-11-30T22:13:32.015Z",
+      "running": false,
+      "interrupted": false,
+      "phases": [
+        {
+          "name": "news",
+          "label": "Notícias (bbtwatch)",
+          "status": "ok",
+          "startedAt": "2026-11-30T22:13:32.046Z",
+          "finishedAt": "2026-11-30T22:13:34.296Z",
+          "secs": 2,
+          "failures": [],
+          "warnings": [
+            {
+              "step": "news-stale",
+              "detail": "notícias dormentes — artigo mais recente é de 2026-10-14 (> 30 dias)",
+              "at": "2026-11-30T22:13:34.258Z"
+            }
+          ]
+        },
+        {
+          "name": "vitrine",
+          "label": "vitrine",
+          "status": "ok",
+          "startedAt": "2026-11-30T22:13:34.296Z",
+          "finishedAt": "2026-11-30T22:13:34.592Z",
+          "secs": 0,
+          "failures": [],
+          "warnings": []
+        },
+        {
+          "name": "discover",
+          "label": "Descoberta de mercado",
+          "status": "falhou",
+          "startedAt": "2026-11-30T22:13:34.592Z",
+          "finishedAt": "2026-11-30T22:13:36.115Z",
+          "secs": 2,
+          "failures": [
+            {
+              "step": "discover-agent",
+              "detail": "  ✗ trustytime/novos: Command failed: curl -sS -L --fail --max-time 45 -A Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36 https://trus",
+              "at": "2026-11-30T22:13:36.040Z"
+            },
+            {
+              "step": "discover-capture",
+              "detail": "  ✗ trustytime/novos: Command failed: curl -sS -L --fail --max-time 45 -A Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36 https://trus",
+              "at": "2026-11-30T22:13:36.093Z"
+            }
+          ],
+          "warnings": []
+        },
+        {
+          "name": "radar",
+          "label": "Radar de mercado",
+          "status": "falhou",
+          "startedAt": "2026-11-30T22:13:36.115Z",
+          "finishedAt": "2026-11-30T22:16:01.124Z",
+          "secs": 145,
+          "failures": [
+            {
+              "step": "radar-agent",
+              "detail": "  ✗ trustytime/novos: Command failed: curl -sS -L --fail --max-time 45 -A Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36 https://trus",
+              "at": "2026-11-30T22:13:37.274Z"
+            },
+            {
+              "step": "radar-capture",
+              "detail": "  ✗ trustytime/novos: Command failed: curl -sS -L --fail --max-time 45 -A Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36 https://trus",
+              "at": "2026-11-30T22:13:37.322Z"
+            }
+          ],
+          "warnings": []
+        },
+        {
+          "name": "hunt",
+          "label": "Caça de mídia",
+          "status": "falhou",
+          "startedAt": "2026-11-30T22:16:01.124Z",
+          "finishedAt": "2026-11-30T22:16:03.552Z",
+          "secs": 2,
+          "failures": [
+            {
+              "step": "hunt-capture",
+              "detail": "alerta: lista de espera — 25/25 referências conferidas em 7 lojas, 11 avistamento(s), 25 erro(s) de loja (sci: 25).",
+              "at": "2026-11-30T22:16:03.473Z"
+            },
+            {
+              "step": "hunt-out",
+              "detail": "alerta: lista de espera — 25/25 referências conferidas em 7 lojas, 11 avistamento(s), 25 erro(s) de loja (sci: 25).",
+              "at": "2026-11-30T22:16:03.504Z"
+            }
+          ],
+          "warnings": []
+        },
+        {
+          "name": "curate",
+          "label": "Curadoria (revisão visual)",
+          "status": "falhou",
+          "startedAt": "2026-11-30T22:16:03.552Z",
+          "finishedAt": "2026-11-30T22:18:07.714Z",
+          "secs": 124,
+          "failures": [
+            {
+              "step": "curate-loop",
+              "detail": null,
+              "at": "2026-11-30T22:16:04.967Z"
+            },
+            {
+              "step": "alerta-check",
+              "detail": "curl: (22) The requested URL returned error: 410",
+              "at": "2026-11-30T22:18:07.634Z"
+            }
+          ],
+          "warnings": []
+        },
+        {
+          "name": "refresh",
+          "label": "Re-pesquisa de evidência",
+          "status": "falhou",
+          "startedAt": "2026-11-30T22:18:07.714Z",
+          "finishedAt": "2026-11-30T22:18:10.230Z",
+          "secs": 3,
+          "failures": [
+            {
+              "step": "refresh-capture",
+              "detail": null,
+              "at": "2026-11-30T22:18:10.203Z"
+            }
+          ],
+          "warnings": []
+        },
+        {
+          "name": "rescore",
+          "label": "Re-score",
+          "status": "ok",
+          "startedAt": "2026-11-30T22:18:10.231Z",
+          "finishedAt": "2026-11-30T22:18:10.464Z",
+          "secs": 0,
+          "failures": [],
+          "warnings": []
+        },
+        {
+          "name": "gate",
+          "label": "Gate + commit",
+          "status": "ok",
+          "startedAt": "2026-11-30T22:18:10.465Z",
+          "finishedAt": "2026-11-30T22:18:28.118Z",
+          "secs": 18,
+          "failures": [],
+          "warnings": []
+        }
+      ],
+      "coveragePct": 99,
+      "commit": "7eb2f65",
+      "finishedAt": "2026-11-30T22:18:28.118Z",
+      "secs": 296
+    },
     {
       "stamp": "2026-11-23",
       "startedAt": "2026-11-23T21:02:24.566Z",
@@ -105,7 +263,7 @@
         }
       ],
       "coveragePct": 99,
-      "commit": "6fbe6ad",
+      "commit": null,
       "finishedAt": "2026-11-23T21:15:31.080Z",
       "secs": 787
     },
@@ -787,108 +945,6 @@
       "commit": null,
       "finishedAt": "2026-10-19T16:36:19.080Z",
       "secs": 914
-    },
-    {
-      "stamp": "2026-10-13",
-      "startedAt": "2026-10-13T12:30:08.625Z",
-      "running": false,
-      "interrupted": false,
-      "phases": [
-        {
-          "name": "news",
-          "label": "Notícias (bbtwatch)",
-          "status": "ok",
-          "startedAt": "2026-10-13T12:30:08.797Z",
-          "finishedAt": "2026-10-13T12:30:10.847Z",
-          "secs": 2,
-          "failures": [],
-          "warnings": []
-        },
-        {
-          "name": "vitrine",
-          "label": "vitrine",
-          "status": "ok",
-          "startedAt": "2026-10-13T12:30:10.847Z",
-          "finishedAt": "2026-10-13T12:30:10.960Z",
-          "secs": 0,
-          "failures": [],
-          "warnings": []
-        },
-        {
-          "name": "discover",
-          "label": "Descoberta de mercado",
-          "status": "ok",
-          "startedAt": "2026-10-13T12:30:10.960Z",
-          "finishedAt": "2026-10-13T12:31:36.559Z",
-          "secs": 86,
-          "failures": [],
-          "warnings": []
-        },
-        {
-          "name": "radar",
-          "label": "Radar de mercado",
-          "status": "ok",
-          "startedAt": "2026-10-13T12:31:36.560Z",
-          "finishedAt": "2026-10-13T12:38:51.226Z",
-          "secs": 435,
-          "failures": [],
-          "warnings": []
-        },
-        {
-          "name": "hunt",
-          "label": "Caça de mídia",
-          "status": "ok",
-          "startedAt": "2026-10-13T12:38:51.226Z",
-          "finishedAt": "2026-10-13T12:40:38.002Z",
-          "secs": 107,
-          "failures": [],
-          "warnings": []
-        },
-        {
-          "name": "curate",
-          "label": "Curadoria (revisão visual)",
-          "status": "ok",
-          "startedAt": "2026-10-13T12:40:38.002Z",
-          "finishedAt": "2026-10-13T12:41:55.316Z",
-          "secs": 77,
-          "failures": [],
-          "warnings": []
-        },
-        {
-          "name": "refresh",
-          "label": "Re-pesquisa de evidência",
-          "status": "ok",
-          "startedAt": "2026-10-13T12:41:55.316Z",
-          "finishedAt": "2026-10-13T12:43:37.346Z",
-          "secs": 102,
-          "failures": [],
-          "warnings": []
-        },
-        {
-          "name": "rescore",
-          "label": "Re-score",
-          "status": "ok",
-          "startedAt": "2026-10-13T12:43:37.346Z",
-          "finishedAt": "2026-10-13T12:43:37.594Z",
-          "secs": 0,
-          "failures": [],
-          "warnings": []
-        },
-        {
-          "name": "gate",
-          "label": "Gate + commit",
-          "status": "ok",
-          "startedAt": "2026-10-13T12:43:37.594Z",
-          "finishedAt": "2026-10-13T12:43:57.666Z",
-          "secs": 20,
-          "failures": [],
-          "warnings": []
-        }
-      ],
-      "coveragePct": 99,
-      "commit": null,
-      "finishedAt": "2026-10-13T12:43:57.666Z",
-      "secs": 829
     }
   ]
 }

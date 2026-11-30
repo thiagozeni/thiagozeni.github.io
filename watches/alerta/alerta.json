@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-30",
   "items": [
     {
       "key": "rolex|134300",
@@ -441,6 +441,30 @@
       ]
     },
     {
+      "key": "rolex|126333",
+      "brand": "Rolex",
+      "ref": "126333",
+      "label": "Rolex DateJust 41 126333 SS Gray Dial Green Roman Dial",
+      "factories": [
+        "QF",
+        "VSF"
+      ],
+      "stores": 5,
+      "reasons": [
+        "lojas"
+      ],
+      "genuine": null,
+      "radarIds": [],
+      "firstSeen": "2026-10-19",
+      "lastSignal": "2026-11-30",
+      "status": "observacao",
+      "catalogRank": null,
+      "photos": [
+        "/media/alerta/al-126333-tk-3.jpg",
+        "/media/alerta/al-126333-tk-5.jpg"
+      ]
+    },
+    {
       "key": "patekphilippe|5810",
       "brand": "Patek Philippe",
       "ref": "5810",
@@ -484,6 +508,28 @@
       ]
     },
     {
+      "key": "panerai|pam1678",
+      "brand": "Panerai",
+      "ref": "PAM1678",
+      "label": "Panerai Luminor Marina Bronzo Blue Ombre Dial",
+      "factories": [
+        "VSF"
+      ],
+      "stores": 4,
+      "reasons": [
+        "lojas"
+      ],
+      "genuine": null,
+      "radarIds": [],
+      "firstSeen": "2026-11-09",
+      "lastSignal": "2026-11-30",
+      "status": "observacao",
+      "catalogRank": null,
+      "photos": [
+        "/media/alerta/al-pam1678-tk-1.jpg"
+      ]
+    },
+    {
       "key": "audemarspiguet|26238",
       "brand": "Audemars Piguet",
       "ref": "26238",
@@ -509,6 +555,7 @@
       "ref": "126331",
       "label": "Rolex DateJust 41 126331 SS/RG RG Diamonds Dial",
       "factories": [
+        "ARF",
         "QF",
         "VSF"
       ],
@@ -527,35 +574,32 @@
       ]
     },
     {
-      "key": "rolex|126333",
-      "brand": "Rolex",
-      "ref": "126333",
-      "label": "Rolex DateJust 41 126333 SS Gray Dial Green Roman Dial",
+      "key": "iwc|iw371620",
+      "brand": "IWC",
+      "ref": "IW371620",
+      "label": "IWC Portugieser Chrono IW371620 White/Blue Dial",
       "factories": [
-        "QF",
-        "VSF"
+        "OCTA"
       ],
-      "stores": 4,
+      "stores": 3,
       "reasons": [
         "lojas"
       ],
       "genuine": null,
       "radarIds": [],
-      "firstSeen": "2026-10-19",
-      "lastSignal": "2026-10-19",
+      "firstSeen": "2026-11-30",
+      "lastSignal": "2026-11-30",
       "status": "observacao",
       "catalogRank": null,
-      "photos": [
-        "/media/alerta/al-126333-tk-3.jpg",
-        "/media/alerta/al-126333-tk-5.jpg"
-      ]
+      "photos": []
     },
     {
-      "key": "panerai|pam1678",
-      "brand": "Panerai",
-      "ref": "PAM1678",
-      "label": "Panerai Luminor Marina Bronzo Blue Ombre Dial",
+      "key": "rolex|126000",
+      "brand": "Rolex",
+      "ref": "126000",
+      "label": "Rolex ROYP040C – Oyster Pert 36mm 904 126000 SS/SS T-Blu",
       "factories": [
+        "Clean",
         "VSF"
       ],
       "stores": 3,
@@ -564,12 +608,12 @@
       ],
       "genuine": null,
       "radarIds": [],
-      "firstSeen": "2026-11-09",
-      "lastSignal": "2026-11-16",
+      "firstSeen": "2026-11-02",
+      "lastSignal": "2026-11-30",
       "status": "observacao",
       "catalogRank": null,
       "photos": [
-        "/media/alerta/al-pam1678-tk-1.jpg"
+        "/media/alerta/al-126000-tk-3.jpg"
       ]
     },
     {
@@ -713,6 +757,63 @@
       ]
     },
     {
+      "key": "richardmille|rm1602",
+      "brand": "Richard Mille",
+      "ref": "RM16-02",
+      "label": "Richard Mille Umi Maker’s RM16-02 Red/White NTPT Skeleton Dial",
+      "factories": [],
+      "stores": 2,
+      "reasons": [
+        "lojas"
+      ],
+      "genuine": null,
+      "radarIds": [],
+      "firstSeen": "2026-11-23",
+      "lastSignal": "2026-11-30",
+      "status": "observacao",
+      "catalogRank": null,
+      "photos": []
+    },
+    {
+      "key": "rolex|116400",
+      "brand": "Rolex",
+      "ref": "116400",
+      "label": "Rolex ROLMIL038 – Milgauss 116400GV SS/SS Black",
+      "factories": [
+        "GSF",
+        "VSF"
+      ],
+      "stores": 2,
+      "reasons": [
+        "lojas"
+      ],
+      "genuine": null,
+      "radarIds": [],
+      "firstSeen": "2026-11-02",
+      "lastSignal": "2026-11-30",
+      "status": "observacao",
+      "catalogRank": null,
+      "photos": []
+    },
+    {
+      "key": "rolex|278274",
+      "brand": "Rolex",
+      "ref": "278274",
+      "label": "Rolex DateJust 31 278274 SS XRF White MOP D...",
+      "factories": [],
+      "stores": 2,
+      "reasons": [
+        "lojas"
+      ],
+      "genuine": null,
+      "radarIds": [],
+      "firstSeen": "2026-11-23",
+      "lastSignal": "2026-11-30",
+      "status": "observacao",
+      "catalogRank": null,
+      "photos": []
+    },
+    {
       "key": "rolex|278273",
       "brand": "Rolex",
       "ref": "278273",
@@ -830,28 +931,6 @@
       "catalogRank": null,
       "photos": [
         "/media/alerta/al-15412bc-tk-2.jpg"
-      ]
-    },
-    {
-      "key": "rolex|126000",
-      "brand": "Rolex",
-      "ref": "126000",
-      "label": "Rolex ROYP040C – Oyster Pert 36mm 904 126000 SS/SS T-Blu",
-      "factories": [
-        "VSF"
-      ],
-      "stores": 2,
-      "reasons": [
-        "lojas"
-      ],
-      "genuine": null,
-      "radarIds": [],
-      "firstSeen": "2026-11-02",
-      "lastSignal": "2026-11-02",
-      "status": "observacao",
-      "catalogRank": null,
-      "photos": [
-        "/media/alerta/al-126000-tk-3.jpg"
       ]
     },
     {
