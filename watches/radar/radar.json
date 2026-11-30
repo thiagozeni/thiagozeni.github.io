@@ -1,6 +1,365 @@
 {
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-30",
   "items": [
+    {
+      "id": "2026-11-30-vsf-226570-vs-arf",
+      "date": "2026-11-30",
+      "kind": "comparativo",
+      "tone": "neutro",
+      "brand": "Rolex",
+      "model": "Explorer II 226570 (mostrador branco)",
+      "factory": "VSF",
+      "title": "Explorer II 226570: VSF supera ARF na cor do mostrador",
+      "summary": "No comparativo, o mostrador da VSF tem branco quente e o da ARF sai branco demais, pálido. Na VSF, o letreiro laranja 'EXPLORER II' bate com o ponteiro laranja e a data fica mais centralizada; os números da luneta da ARF são mais grossos. As duas usam o DD3285, com pequenas diferenças de movimento.",
+      "catalogRank": 130,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://www.susanreviews.com/2026/11/30/replica-rolex-explorer-ii-226570-vsf-vs-arf/",
+          "title": "Replica Rolex Explorer II 226570 VSF vs ARF",
+          "site": "susanreviews.com",
+          "type": "blog",
+          "bias": "enthusiast"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-vsf-politica-sem-devolucao",
+      "date": "2026-11-30",
+      "kind": "fabrica",
+      "tone": "negativo",
+      "brand": "",
+      "model": "",
+      "factory": "VSF",
+      "title": "Relato: VSF deixaria de aceitar devoluções",
+      "summary": "A autora do blog diz ter ouvido que a VS Factory não aceitará mais devoluções, nem de relógios com defeito. É um relato não confirmado e o motivo é desconhecido.",
+      "catalogRank": null,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://www.susanreviews.com/2026/11/30/replica-rolex-explorer-ii-226570-vsf-vs-arf/",
+          "title": "Replica Rolex Explorer II 226570 VSF vs ARF",
+          "site": "susanreviews.com",
+          "type": "blog",
+          "bias": "enthusiast"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-zf-15300",
+      "date": "2026-11-29",
+      "kind": "comparativo",
+      "tone": "positivo",
+      "brand": "Audemars Piguet",
+      "model": "Royal Oak 15300 (39mm)",
+      "factory": "ZF",
+      "title": "ZF 15300 chega aos compradores com proporções elogiadas",
+      "summary": "Ao lado do ZF 15510 de 41mm, o dono descreve a proporção mostrador/luneta do 15300 como 'perfeição' e acha o 15300 levemente mais fino. Antes, membros pediam que a ZF corrigisse o rehaut. Uma loja já lista as versões de mostrador azul, branco e preto.",
+      "catalogRank": 151,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/zf-launches-15300.11052725/",
+          "title": "ZF launches 15300",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "neutral"
+        },
+        {
+          "url": "https://crwatch.ru/",
+          "title": "China replica watch – Newest Products",
+          "site": "crwatch.ru",
+          "type": "reseller",
+          "bias": "reseller"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-zf-tudor-bb-chrono-m79360",
+      "date": "2026-11-29",
+      "kind": "comparativo",
+      "tone": "neutro",
+      "brand": "Tudor",
+      "model": "Black Bay Chronograph M79360 'Reverse Panda'",
+      "factory": "ZF",
+      "title": "ZF Black Bay Chrono vs genuíno: boa caixa, movimento diferente",
+      "summary": "A ZF usa um A7750, mais barulhento e totalmente diferente do MT5813 do genuíno. Os elos têm formato diferente, a gravação do fecho parece estampada e a pulseira é mais leve. As proporções da caixa e a coroa ficam próximas do genuíno, mas o revisor diz que não chega ao nível de um Submariner VSF ou Clean.",
+      "catalogRank": null,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/rwi-comparison-review-zf-tudor-black-bay-chronograph-vs-gen.11057585/",
+          "title": "RWI Comparison Review: ZF Tudor Black Bay Chronograph vs GEN",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-desconhecida-pam000-letreiro-torto",
+      "date": "2026-11-29",
+      "kind": "defeito",
+      "tone": "negativo",
+      "brand": "Panerai",
+      "model": "Luminor PAM000",
+      "factory": "Desconhecida",
+      "title": "PAM000 com letreiro 'Luminor' torto",
+      "summary": "Um dono relata a palavra 'Luminor' levemente desalinhada no mostrador, um defeito de QC que denuncia a réplica. A fábrica não foi informada.",
+      "catalogRank": null,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/panerai-pam000-crooked-lettering.11059079/",
+          "title": "Panerai PAM000 crooked lettering",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-desconhecida-rm64-01",
+      "date": "2026-11-29",
+      "kind": "lancamento",
+      "tone": "neutro",
+      "brand": "Richard Mille",
+      "model": "RM 64-01 Tourbillon Colnago",
+      "factory": "Desconhecida",
+      "title": "Nova réplica do RM 64-01 Tourbillon Colnago",
+      "summary": "A caixa foi elogiada, mas a decoração entre 1h e 4h é fraca e um componente está fora da posição correta. Movimento e fábrica não foram informados.",
+      "catalogRank": null,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/richard-mille-rm-64-01-tourbillon-colnago.11059060/",
+          "title": "Richard Mille RM 64-01 Tourbillon Colnago",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-zf-jlc-reserve-de-marche",
+      "date": "2026-11-29",
+      "kind": "lancamento",
+      "tone": "neutro",
+      "brand": "Jaeger-LeCoultre",
+      "model": "Master Ultra Thin Réserve de Marche (mostrador branco)",
+      "factory": "ZF",
+      "title": "ZF passa a oferecer JLC Réserve de Marche com 'Calibre 938'",
+      "summary": "A ZF agora oferece o modelo com um movimento asiático 'Calibre 938'. Ainda não há reviews da versão ZF nem do A938, então a qualidade frente à APSF é desconhecida.",
+      "catalogRank": null,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/jl-reserve-de-marche-white-zf.11059076/",
+          "title": "JL Reserve De Marche White ZF",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-aprf-rm35-02-rolamentos",
+      "date": "2026-11-29",
+      "kind": "comparativo",
+      "tone": "negativo",
+      "brand": "Richard Mille",
+      "model": "RM 35-02",
+      "factory": "APRF",
+      "title": "RM 35-02 com movimento APRF: rolamentos pretos denunciam",
+      "summary": "O movimento APRF tem rolamentos pretos no verso, enquanto todos os genuínos conferidos têm rolamentos prateados. A APRF teria copiado renderizações antigas ou de protótipo.",
+      "catalogRank": null,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/building-the-absolute-closest-rm-35-02-possible.11042605/",
+          "title": "Building the Absolute Closest RM 35-02 Possible",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "enthusiast"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-28-arf-136660",
+      "date": "2026-11-28",
+      "kind": "defeito",
+      "tone": "negativo",
+      "brand": "Rolex",
+      "model": "Deepsea 136660",
+      "factory": "ARF",
+      "title": "Deepsea 136660 da ARF sai com mostrador da geração anterior",
+      "summary": "Membros apontam que o lançamento da ARF usa o fundo do 136660, mas o layout de mostrador do 126660: são 5 linhas de texto, enquanto o genuíno 136660 tem 4. A mistura de gerações denuncia a réplica.",
+      "catalogRank": 50,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/arf-releasing-rolex-136660-models.11057060/",
+          "title": "ARF Releasing Rolex 136660 Models",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-28-desconhecida-tudor-ranger-gmt-2026",
+      "date": "2026-11-28",
+      "kind": "lancamento",
+      "tone": "neutro",
+      "brand": "Tudor",
+      "model": "Ranger GMT 2026 'Northflag' (M9140G1A0U-0001)",
+      "factory": "Desconhecida",
+      "title": "Primeira réplica do novo Tudor Ranger GMT 2026",
+      "summary": "Uma fábrica não identificada lançou a réplica do Ranger GMT de 40mm (o genuíno usa o MT5652-U, certificado COSC). Membros suspeitam de um Hangzhou 6460 (base A2836) com decoração falsa, movimento que eles criticam pela baixa confiabilidade. Relatam ainda que as fábricas não acertam a cor do mostrador do Tudor Monarch, por isso ele ainda não foi copiado.",
+      "catalogRank": null,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/tudor-northflag-gmt-2026-rep-release.11058995/",
+          "title": "Tudor \"Northflag\" GMT 2026 Rep Release",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-28-octa-26238",
+      "date": "2026-11-28",
+      "kind": "comparativo",
+      "tone": "neutro",
+      "brand": "Audemars Piguet",
+      "model": "Royal Oak Offshore 42mm 26238",
+      "factory": "OCTA",
+      "title": "OCTA 26238 com clone 4404: bom, mas com ressalvas",
+      "summary": "Um membro diz que o 26238TI está 'muito bom', com muitos detalhes corretos, mas que o mostrador poderia ser mais claro. Nas fotos da versão baby blue, o ponteiro de horas parece ter se deslocado. A fivela do genuíno é de 20mm, mas as pulseiras aftermarket vêm em 28/24.",
+      "catalogRank": null,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/ap-26238-with-4404-super-clone.11053732/",
+          "title": "AP 26238 with 4404 super clone",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-28-smf-speedmaster-white-v2",
+      "date": "2026-11-28",
+      "kind": "comparativo",
+      "tone": "negativo",
+      "brand": "Omega",
+      "model": "Speedmaster Professional White Dial 310.30.42.50.04.001",
+      "factory": "SMF",
+      "title": "SMF Speedmaster White V2: 'intermediário honesto', não superclone",
+      "summary": "A review aponta mostrador prateado em vez do branco leitoso do genuíno, subdials afastados demais pela base ST19, pulseira leve com folga e fundo de pressão em vez de rosqueado. Membros dizem que esses erros impedem chamá-lo de superclone.",
+      "catalogRank": null,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/review-smf-factory-omega-speedmaster-professional-white-dial-v2-ref-310-30-42-50-04-001.11059003/",
+          "title": "Review: SMF Factory Omega Speedmaster Professional \"White Dial\" V2",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-27-3kf-parmigiani-tonda-1950-moonphase",
+      "date": "2026-11-27",
+      "kind": "lancamento",
+      "tone": "negativo",
+      "brand": "Parmigiani Fleurier",
+      "model": "Tonda 1950 Moonphase",
+      "factory": "3KF (atribuição contestada)",
+      "title": "Tonda 1950 Moonphase 'da 3KF' tem combinações de fantasia",
+      "summary": "Membros apontam que quase todas as combinações de metal e mostrador não existem no genuíno. Revendedores consultados dizem que é '3KF falso', e ainda não há review.",
+      "catalogRank": null,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/3kf-releasing-parmigiani-fleurier-tonda-1950-moonphase.11058480/",
+          "title": "3KF Releasing Parmigiani Fleurier Tonda 1950 Moonphase!",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-26-iwf-iwc-pilot-chrono-top-gun",
+      "date": "2026-11-26",
+      "kind": "lancamento",
+      "tone": "neutro",
+      "brand": "IWC",
+      "model": "Pilot's Watch Chronograph / TOP GUN cerâmica",
+      "factory": "IWF",
+      "title": "IW Factory lança cronógrafos IWC Pilot e TOP GUN",
+      "summary": "A série TOP GUN em cerâmica (preta, branca e azul) usa o movimento integrado '69380' e o Pilot Chronograph (borracha ou aço) usa o '69385'. No QC, os membros confirmaram que o lume está correto (o genuíno só ilumina os ponteiros e os índices 12/3/6/9), mas notaram que o '8' da data parece grosso.",
+      "catalogRank": null,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/iwf-releasing-iwc-pilot-chronos.11058693/",
+          "title": "IWF Releasing IWC Pilot Chronos",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-25-zf-tudor-pelagos-ultra",
+      "date": "2026-11-25",
+      "kind": "comparativo",
+      "tone": "negativo",
+      "brand": "Tudor",
+      "model": "Pelagos Ultra (Titânio)",
+      "factory": "ZF",
+      "title": "ZF Pelagos Ultra: pulseira 'horrível' frente ao genuíno",
+      "summary": "Um dono do genuíno lista as diferenças: o teal do genuíno é mais escuro, o ajuste da data é invertido, o cristal muda visto de lado e a pulseira da ZF é 'horrível', com fecho e glide-lock muito duros. Na mesma thread, uma pulseira 'genuína' comprada no eBay se revelou falsa.",
+      "catalogRank": null,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/zf-tudor-pelagoa-ultra-titanium.11038576/",
+          "title": "ZF Tudor Pelagos Ultra Titanium",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-24-zf-iwc-top-gun-lake-tahoe",
+      "date": "2026-11-24",
+      "kind": "lancamento",
+      "tone": "neutro",
+      "brand": "IWC",
+      "model": "Pilot Chronograph TOP GUN 'Lake Tahoe' (cerâmica branca)",
+      "factory": "ZF",
+      "title": "ZF lança IWC TOP GUN Lake Tahoe em cerâmica branca",
+      "summary": "Membros veem a ZF retomando a antiga linha da APS e o novo movimento clone da DD. A espessura é o ponto em aberto, já que o genuíno em cerâmica é bem mais grosso que a versão Ceratanium. Ainda não há QC da IWF para comparar.",
+      "catalogRank": null,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/zf-iwc-top-gun-edition-%E2%80%9Clake-tahoe%E2%80%9D-white-ceramic.11058639/",
+          "title": "ZF IWC TOP GUN Edition \"Lake Tahoe\" White Ceramic",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "neutral"
+        }
+      ]
+    },
     {
       "id": "2026-11-16-rich-vs-vsf-gmt",
       "date": "2026-11-16",
@@ -700,35 +1059,6 @@
           "site": "susanreviews.com",
           "type": "blog",
           "bias": "enthusiast"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-01-octa-26238",
-      "date": "2026-11-01",
-      "kind": "comparativo",
-      "tone": "negativo",
-      "brand": "Audemars Piguet",
-      "model": "Royal Oak Offshore 26238 (TI/ST)",
-      "factory": "OCTA",
-      "title": "OCTA 26238: flyback real, mas 'free-sprung' possivelmente sem pesos",
-      "summary": "O Dandong 4404 tem flyback de verdade e a troca rápida de pulseira imita a trava dupla do genuíno. Mas os Dandong vendidos como free-sprung às vezes não têm pesos no balanço, então é bom pedir foto macro do balanço antes de comprar. No fórum, o 4404 clone apresenta deriva do ponteiro do cronógrafo.",
-      "catalogRank": null,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://www.bssysu.com/4224.html",
-          "title": "OCTA 26238TI/ST 测评",
-          "site": "bssysu.com",
-          "type": "comparativo",
-          "bias": "reseller"
-        },
-        {
-          "url": "https://forum.replica-watch.info/threads/ap-26238-with-4404-super-clone.11053732/",
-          "title": "AP 26238 with 4404 super clone",
-          "site": "forum.replica-watch.info",
-          "type": "forum",
-          "bias": "neutral"
         }
       ]
     },
@@ -3541,50 +3871,6 @@
         {
           "url": "https://www.susanreviews.com/2026/09/07/rumors/",
           "title": "Rumors",
-          "site": "susanreviews.com",
-          "type": "blog",
-          "bias": "enthusiast"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-04-dd-calibres-regressao",
-      "date": "2026-09-04",
-      "kind": "defeito",
-      "tone": "negativo",
-      "brand": "Rolex",
-      "model": "calibres clone DD série 32 (3235/3230/3285) e 4131",
-      "factory": "DD (Dandong, movimentos)",
-      "title": "Fornecedora DD simplificou peças e estagnou no desenvolvimento, aponta análise",
-      "summary": "Nos calibres da série 32, a DD trocou a placa especial que segura o calendário por uma placa simples com parafuso fendado. Desde o 4302 ela usa 'free-sprung' falso, com o regulador escondido. Projetos para Patek (módulos sobre o 324 e o CH-520) não avançam há muito tempo.",
-      "catalogRank": null,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://www.wristwatchspot.com/2026/09/04/dd-movements-talk/",
-          "title": "DD Movements Talk",
-          "site": "wristwatchspot.com",
-          "type": "blog",
-          "bias": "enthusiast"
-        }
-      ]
-    },
-    {
-      "id": "2026-08-31-ddf-5711-330-hacking",
-      "date": "2026-08-31",
-      "kind": "versao",
-      "tone": "positivo",
-      "brand": "Patek Philippe",
-      "model": "Nautilus 5711/1A (azul)",
-      "factory": "DDF",
-      "title": "DDF é a primeira a lançar o 5711 com clone 330 com parada de segundos",
-      "summary": "O novo 5711 azul da DDF tem o clone 330 com parada do ponteiro de segundos na acertagem (hacking), corrigindo uma falha antiga do movimento. As gravações do movimento também ficaram mais fundas e limpas. BBF e 3KF anunciaram o mesmo calibre, mas ainda não lançaram.",
-      "catalogRank": null,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://www.susanreviews.com/2026/08/31/ddf-nautilus-5711/",
-          "title": "DDF Nautilus 5711",
           "site": "susanreviews.com",
           "type": "blog",
           "bias": "enthusiast"

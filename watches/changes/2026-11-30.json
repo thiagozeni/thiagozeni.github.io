@@ -1,0 +1,34 @@
+{
+  "stamp": "2026-11-30",
+  "previousStamp": "2026-11-23",
+  "newModels": [],
+  "removedModels": [],
+  "scoreChanges": [
+    {
+      "rank": 51,
+      "from": 8.38,
+      "to": 8.52,
+      "delta": 0.14
+    },
+    {
+      "rank": 52,
+      "from": 8.18,
+      "to": 8.28,
+      "delta": 0.1
+    }
+  ],
+  "confidenceChanges": [],
+  "newMedia": [
+    {
+      "rank": 119,
+      "count": 2
+    }
+  ],
+  "newNews": [],
+  "summary": {
+    "newModels": 0,
+    "scoreChanges": 2,
+    "newMedia": 2,
+    "newNews": 0
+  }
+}

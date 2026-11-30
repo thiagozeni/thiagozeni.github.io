@@ -591,7 +591,9 @@
       "lastSignal": "2026-11-30",
       "status": "observacao",
       "catalogRank": null,
-      "photos": []
+      "photos": [
+        "/media/alerta/al-iw371620-tk-1.jpg"
+      ]
     },
     {
       "key": "rolex|126000",
@@ -793,7 +795,9 @@
       "lastSignal": "2026-11-30",
       "status": "observacao",
       "catalogRank": null,
-      "photos": []
+      "photos": [
+        "/media/alerta/al-116400-tk-3.jpg"
+      ]
     },
     {
       "key": "rolex|278274",
@@ -1057,6 +1061,28 @@
         "/media/alerta/al-5810g-tk-1.jpg",
         "/media/alerta/al-5810g-tk-2.jpg"
       ]
+    },
+    {
+      "key": "richardmille|rm6401",
+      "brand": "Richard Mille",
+      "ref": "RM64-01",
+      "label": "Richard Mille RM 64-01 Tourbillon Colnago",
+      "factories": [
+        "Desconhecida"
+      ],
+      "stores": 0,
+      "reasons": [
+        "radar"
+      ],
+      "genuine": null,
+      "radarIds": [
+        "2026-11-29-desconhecida-rm64-01"
+      ],
+      "firstSeen": "2026-11-30",
+      "lastSignal": "2026-11-30",
+      "status": "observacao",
+      "catalogRank": null,
+      "photos": []
     },
     {
       "key": "iwc|iw389401",

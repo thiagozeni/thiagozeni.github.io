@@ -73250,80 +73250,6 @@
     "collectedAt": "2026-11-12T18:51:46.154Z"
   },
   {
-    "id": "hunt-seamaster-planet-ocean-600m-1",
-    "model": "Seamaster Planet Ocean 600M",
-    "brand": "Omega",
-    "factory": "VSF",
-    "type": "imagem",
-    "status": "validado",
-    "title": "Omega Seamaster Planet Ocean 600M — vsfwatcheshub.com",
-    "source": "vsfwatcheshub.com",
-    "sourceDomain": "vsfwatcheshub.com",
-    "image": "https://vsfwatcheshub.com/wp-content/uploads/2026/02/20260206-065855_595cc0.webp",
-    "localImage": "/media/img/hunt-seamaster-planet-ocean-600m-1.webp",
-    "confidence": 85,
-    "matchReasons": [
-      "marca:Omega",
-      "fabrica:VSF",
-      "caca-agentica",
-      "Page title: 'VSF Omega Seamaster Planet Ocean 600M Ref 215.30.44.21.01.001 Black Dial Stainless Steel Super Clone'; text names the movement 'VSF Clone Cal.8900'. Gallery image; fetch confirmed image/webp. Watermark not visually checked."
-    ],
-    "factoryVerified": true,
-    "tags": [
-      "hunt",
-      "clean"
-    ],
-    "collectedAt": "2026-11-23T21:10:11.537Z",
-    "mediaType": "image",
-    "entity": {
-      "kind": "model",
-      "key": "Seamaster Planet Ocean 600M"
-    },
-    "quality": {
-      "width": null,
-      "height": null,
-      "hasWatermark": false,
-      "sourceTier": 1
-    }
-  },
-  {
-    "id": "hunt-seamaster-planet-ocean-600m-2",
-    "model": "Seamaster Planet Ocean 600M",
-    "brand": "Omega",
-    "factory": "VSF",
-    "type": "imagem",
-    "status": "validado",
-    "title": "Omega Seamaster Planet Ocean 600M — vsfwatcheshub.com",
-    "source": "vsfwatcheshub.com",
-    "sourceDomain": "vsfwatcheshub.com",
-    "image": "https://vsfwatcheshub.com/wp-content/uploads/2026/02/20260206-065733_103ddb.webp",
-    "localImage": "/media/img/hunt-seamaster-planet-ocean-600m-2.webp",
-    "confidence": 85,
-    "matchReasons": [
-      "marca:Omega",
-      "fabrica:VSF",
-      "caca-agentica",
-      "Same page and variant (215.30.44.21.01.001 black dial, VSF 8900). Gallery image; fetch confirmed image/webp."
-    ],
-    "factoryVerified": true,
-    "tags": [
-      "hunt",
-      "clean"
-    ],
-    "collectedAt": "2026-11-23T21:10:11.578Z",
-    "mediaType": "image",
-    "entity": {
-      "kind": "model",
-      "key": "Seamaster Planet Ocean 600M"
-    },
-    "quality": {
-      "width": null,
-      "height": null,
-      "hasWatermark": false,
-      "sourceTier": 1
-    }
-  },
-  {
     "id": "hunt-seamaster-planet-ocean-600m-3",
     "model": "Seamaster Planet Ocean 600M",
     "brand": "Omega",
@@ -73348,6 +73274,80 @@
       "clean"
     ],
     "collectedAt": "2026-11-23T21:10:11.607Z",
+    "mediaType": "image",
+    "entity": {
+      "kind": "model",
+      "key": "Seamaster Planet Ocean 600M"
+    },
+    "quality": {
+      "width": null,
+      "height": null,
+      "hasWatermark": false,
+      "sourceTier": 1
+    }
+  },
+  {
+    "id": "hunt-seamaster-planet-ocean-600m-1",
+    "model": "Seamaster Planet Ocean 600M",
+    "brand": "Omega",
+    "factory": "VSF",
+    "type": "imagem",
+    "status": "validado",
+    "title": "Omega Seamaster Planet Ocean 600M — thevsfactory.com",
+    "source": "thevsfactory.com",
+    "sourceDomain": "thevsfactory.com",
+    "image": "https://thevsfactory.com/wp-content/uploads/2026/06/i1694185438_3406_0-1.jpg",
+    "localImage": "/media/img/hunt-seamaster-planet-ocean-600m-1.jpg",
+    "confidence": 85,
+    "matchReasons": [
+      "marca:Omega",
+      "fabrica:VSF",
+      "caca-agentica",
+      "Imagem principal (link de compartilhamento) da página VSF intitulada 'Planet Ocean 600M 43.5mm Black/Orange Dial (215.32.44.21.01.001) – DD8900'; texto confirma mostrador preto com numerais laranja, bisel cerâmico preto, borracha. Validada image/jpeg 476.6KB; marca d'água não verificada visualmente."
+    ],
+    "factoryVerified": true,
+    "tags": [
+      "hunt",
+      "clean"
+    ],
+    "collectedAt": "2026-11-30T23:13:11.948Z",
+    "mediaType": "image",
+    "entity": {
+      "kind": "model",
+      "key": "Seamaster Planet Ocean 600M"
+    },
+    "quality": {
+      "width": null,
+      "height": null,
+      "hasWatermark": false,
+      "sourceTier": 1
+    }
+  },
+  {
+    "id": "hunt-seamaster-planet-ocean-600m-2",
+    "model": "Seamaster Planet Ocean 600M",
+    "brand": "Omega",
+    "factory": "VSF",
+    "type": "imagem",
+    "status": "validado",
+    "title": "Omega Seamaster Planet Ocean 600M — thevsfactory.com",
+    "source": "thevsfactory.com",
+    "sourceDomain": "thevsfactory.com",
+    "image": "https://thevsfactory.com/wp-content/uploads/2026/06/i1694185438_6340_1.jpg",
+    "localImage": "/media/img/hunt-seamaster-planet-ocean-600m-2.jpg",
+    "confidence": 85,
+    "matchReasons": [
+      "marca:Omega",
+      "fabrica:VSF",
+      "caca-agentica",
+      "Foto da galeria da mesma página de produto VSF 215.32.44.21.01.001 DD8900. Validada image/jpeg 492.3KB; marca d'água não verificada visualmente."
+    ],
+    "factoryVerified": true,
+    "tags": [
+      "hunt",
+      "clean"
+    ],
+    "collectedAt": "2026-11-30T23:13:12.267Z",
     "mediaType": "image",
     "entity": {
       "kind": "model",
