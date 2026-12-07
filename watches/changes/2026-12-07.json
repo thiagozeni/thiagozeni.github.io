@@ -1,0 +1,27 @@
+{
+  "stamp": "2026-12-07",
+  "previousStamp": "2026-11-30",
+  "newModels": [],
+  "removedModels": [],
+  "scoreChanges": [],
+  "confidenceChanges": [
+    {
+      "rank": 56,
+      "from": 63,
+      "to": 76
+    }
+  ],
+  "newMedia": [
+    {
+      "rank": 48,
+      "count": 8
+    }
+  ],
+  "newNews": [],
+  "summary": {
+    "newModels": 0,
+    "scoreChanges": 0,
+    "newMedia": 8,
+    "newNews": 0
+  }
+}

@@ -73359,5 +73359,263 @@
       "hasWatermark": false,
       "sourceTier": 1
     }
+  },
+  {
+    "id": "st-48-tk-213206-1",
+    "model": "Datejust 41 Rhodium",
+    "brand": "Rolex",
+    "factory": "VSF",
+    "type": "imagem",
+    "status": "validado",
+    "title": "DateJust 41mm 126334 RRF 1:1 Best Edition Blue Textured Stick Dial on Oyster Bracelet JH3235 (Free Sprung)",
+    "source": "tkwatch.xyz",
+    "sourceDomain": "tkwatch.xyz",
+    "image": "https://image.tkwatch.xyz/2026/12/01061214/20261201_593.jpg",
+    "localImage": "/media/img/st-48-tk-213206-1.jpg",
+    "mediaType": "image",
+    "confidence": 80,
+    "matchReasons": [
+      "referencia:126334",
+      "loja-api:titulo"
+    ],
+    "factoryVerified": false,
+    "tags": [
+      "loja-api",
+      "tk"
+    ],
+    "collectedAt": "2026-12-07T22:48:48.016Z"
+  },
+  {
+    "id": "st-48-tk-213206-2",
+    "model": "Datejust 41 Rhodium",
+    "brand": "Rolex",
+    "factory": "VSF",
+    "type": "imagem",
+    "status": "validado",
+    "title": "DateJust 41mm 126334 RRF 1:1 Best Edition Blue Textured Stick Dial on Oyster Bracelet JH3235 (Free Sprung)",
+    "source": "tkwatch.xyz",
+    "sourceDomain": "tkwatch.xyz",
+    "image": "https://image.tkwatch.xyz/2026/12/01061214/20261201_593.jpg",
+    "localImage": "/media/img/st-48-tk-213206-2.jpg",
+    "mediaType": "image",
+    "confidence": 80,
+    "matchReasons": [
+      "referencia:126334",
+      "loja-api:titulo"
+    ],
+    "factoryVerified": false,
+    "tags": [
+      "loja-api",
+      "tk"
+    ],
+    "collectedAt": "2026-12-07T22:48:48.093Z"
+  },
+  {
+    "id": "st-48-tk-213206-3",
+    "model": "Datejust 41 Rhodium",
+    "brand": "Rolex",
+    "factory": "VSF",
+    "type": "imagem",
+    "status": "validado",
+    "title": "DateJust 41mm 126334 RRF 1:1 Best Edition Blue Textured Stick Dial on Oyster Bracelet JH3235 (Free Sprung)",
+    "source": "tkwatch.xyz",
+    "sourceDomain": "tkwatch.xyz",
+    "image": "https://image.tkwatch.xyz/2026/12/01061221/20261201_594.jpg",
+    "localImage": "/media/img/st-48-tk-213206-3.jpg",
+    "mediaType": "image",
+    "confidence": 80,
+    "matchReasons": [
+      "referencia:126334",
+      "loja-api:titulo"
+    ],
+    "factoryVerified": false,
+    "tags": [
+      "loja-api",
+      "tk"
+    ],
+    "collectedAt": "2026-12-07T22:48:48.216Z"
+  },
+  {
+    "id": "st-48-tk-213206-4",
+    "model": "Datejust 41 Rhodium",
+    "brand": "Rolex",
+    "factory": "VSF",
+    "type": "imagem",
+    "status": "validado",
+    "title": "DateJust 41mm 126334 RRF 1:1 Best Edition Blue Textured Stick Dial on Oyster Bracelet JH3235 (Free Sprung)",
+    "source": "tkwatch.xyz",
+    "sourceDomain": "tkwatch.xyz",
+    "image": "https://image.tkwatch.xyz/2026/12/01061228/20261201_595.jpg",
+    "localImage": "/media/img/st-48-tk-213206-4.jpg",
+    "mediaType": "image",
+    "confidence": 80,
+    "matchReasons": [
+      "referencia:126334",
+      "loja-api:titulo"
+    ],
+    "factoryVerified": false,
+    "tags": [
+      "loja-api",
+      "tk"
+    ],
+    "collectedAt": "2026-12-07T22:48:48.362Z"
+  },
+  {
+    "id": "st-48-tk-213181-1",
+    "model": "Datejust 41 Rhodium",
+    "brand": "Rolex",
+    "factory": "VSF",
+    "type": "imagem",
+    "status": "validado",
+    "title": "DateJust 41mm 126334 RRF 1:1 Best Edition Green Textured Stick Dial on Oyster Bracelet JH3235 (Free Sprung)",
+    "source": "tkwatch.xyz",
+    "sourceDomain": "tkwatch.xyz",
+    "image": "https://image.tkwatch.xyz/2026/12/01060528/20261201_569.jpg",
+    "localImage": "/media/img/st-48-tk-213181-1.jpg",
+    "mediaType": "image",
+    "confidence": 80,
+    "matchReasons": [
+      "referencia:126334",
+      "loja-api:titulo"
+    ],
+    "factoryVerified": false,
+    "tags": [
+      "loja-api",
+      "tk"
+    ],
+    "collectedAt": "2026-12-07T22:48:48.400Z"
+  },
+  {
+    "id": "st-48-tk-213181-2",
+    "model": "Datejust 41 Rhodium",
+    "brand": "Rolex",
+    "factory": "VSF",
+    "type": "imagem",
+    "status": "validado",
+    "title": "DateJust 41mm 126334 RRF 1:1 Best Edition Green Textured Stick Dial on Oyster Bracelet JH3235 (Free Sprung)",
+    "source": "tkwatch.xyz",
+    "sourceDomain": "tkwatch.xyz",
+    "image": "https://image.tkwatch.xyz/2026/12/01060528/20261201_569.jpg",
+    "localImage": "/media/img/st-48-tk-213181-2.jpg",
+    "mediaType": "image",
+    "confidence": 80,
+    "matchReasons": [
+      "referencia:126334",
+      "loja-api:titulo"
+    ],
+    "factoryVerified": false,
+    "tags": [
+      "loja-api",
+      "tk"
+    ],
+    "collectedAt": "2026-12-07T22:48:48.423Z"
+  },
+  {
+    "id": "st-48-tk-213181-3",
+    "model": "Datejust 41 Rhodium",
+    "brand": "Rolex",
+    "factory": "VSF",
+    "type": "imagem",
+    "status": "validado",
+    "title": "DateJust 41mm 126334 RRF 1:1 Best Edition Green Textured Stick Dial on Oyster Bracelet JH3235 (Free Sprung)",
+    "source": "tkwatch.xyz",
+    "sourceDomain": "tkwatch.xyz",
+    "image": "https://image.tkwatch.xyz/2026/12/01060535/20261201_570.jpg",
+    "localImage": "/media/img/st-48-tk-213181-3.jpg",
+    "mediaType": "image",
+    "confidence": 80,
+    "matchReasons": [
+      "referencia:126334",
+      "loja-api:titulo"
+    ],
+    "factoryVerified": false,
+    "tags": [
+      "loja-api",
+      "tk"
+    ],
+    "collectedAt": "2026-12-07T22:48:48.564Z"
+  },
+  {
+    "id": "st-48-tk-213181-4",
+    "model": "Datejust 41 Rhodium",
+    "brand": "Rolex",
+    "factory": "VSF",
+    "type": "imagem",
+    "status": "validado",
+    "title": "DateJust 41mm 126334 RRF 1:1 Best Edition Green Textured Stick Dial on Oyster Bracelet JH3235 (Free Sprung)",
+    "source": "tkwatch.xyz",
+    "sourceDomain": "tkwatch.xyz",
+    "image": "https://image.tkwatch.xyz/2026/12/01060542/20261201_571.jpg",
+    "localImage": "/media/img/st-48-tk-213181-4.jpg",
+    "mediaType": "image",
+    "confidence": 80,
+    "matchReasons": [
+      "referencia:126334",
+      "loja-api:titulo"
+    ],
+    "factoryVerified": false,
+    "tags": [
+      "loja-api",
+      "tk"
+    ],
+    "collectedAt": "2026-12-07T22:48:48.698Z"
+  },
+  {
+    "id": "sv-27-vsf-21921",
+    "model": "Datejust 41 Blue Motif",
+    "brand": "Rolex",
+    "factory": "VSF",
+    "type": "video",
+    "status": "validado",
+    "title": "VS Factory Rolex Datejust 41mm White Gold Fluted Bezel Azzurro Blue Roman Dial (126334) 1:1 Super Clone – DD3235 Movement — vídeo de produto (vsfactory.us)",
+    "source": "vsfactory.us",
+    "sourceDomain": "vsfactory.us",
+    "sourceUrl": "https://thevsfactory.com/product/vs-factory-rolex-datejust-41mm-white-gold-fluted-bezel-azzurro-blue-roman-dial-126334-11-super-clone-dd3235-movement/",
+    "embedUrl": "https://player.vimeo.com/video/1249898040",
+    "embedKind": "vimeo",
+    "image": null,
+    "thumb": "https://i.vimeocdn.com/video/2230393565-88ac21e9878722ce67484b6ea699d31dd17b7061844ddcbe4136d2eff91949ba-d_200x150?region=us",
+    "mediaType": "video",
+    "confidence": 80,
+    "matchReasons": [
+      "product-page-video",
+      "loja-api:titulo"
+    ],
+    "factoryVerified": true,
+    "tags": [
+      "product-video",
+      "vimeo",
+      "vsf"
+    ],
+    "collectedAt": "2026-12-07T22:50:58.245Z"
+  },
+  {
+    "id": "sv-29-py-19245",
+    "model": "Royal Oak 15510 (50th Anniv Verde)",
+    "brand": "Audemars Piguet",
+    "factory": "OCTA",
+    "type": "video",
+    "status": "validado",
+    "title": "Audemars Piguet Royal Oak 15510ST Green Dial Super Clone OCTA Factory 41mm (Free Sprung) — vídeo de produto (pyluxury.com)",
+    "source": "pyluxury.com",
+    "sourceDomain": "pyluxury.com",
+    "sourceUrl": "https://pyluxury.com/product/audemars-piguet-royal-oak-15510st-green-dial-super-clone/",
+    "embedUrl": "https://player.vimeo.com/video/1246295711",
+    "embedKind": "vimeo",
+    "image": null,
+    "thumb": "https://i.vimeocdn.com/video/2225651166-331905f5d3cb0a10855e4000148979f4bd06cccaa0c6c6b911d028b8cfb146d2-d_295x166?region=us",
+    "mediaType": "video",
+    "confidence": 80,
+    "matchReasons": [
+      "product-page-video",
+      "loja-api:titulo"
+    ],
+    "factoryVerified": true,
+    "tags": [
+      "product-video",
+      "vimeo",
+      "py"
+    ],
+    "collectedAt": "2026-12-07T22:51:11.580Z"
   }
 ]
