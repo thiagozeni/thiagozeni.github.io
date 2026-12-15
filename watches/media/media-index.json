@@ -73250,117 +73250,6 @@
     "collectedAt": "2026-11-12T18:51:46.154Z"
   },
   {
-    "id": "hunt-seamaster-planet-ocean-600m-3",
-    "model": "Seamaster Planet Ocean 600M",
-    "brand": "Omega",
-    "factory": "VSF",
-    "type": "imagem",
-    "status": "validado",
-    "title": "Omega Seamaster Planet Ocean 600M — vsfwatcheshub.com",
-    "source": "vsfwatcheshub.com",
-    "sourceDomain": "vsfwatcheshub.com",
-    "image": "https://vsfwatcheshub.com/wp-content/uploads/2026/02/20260206-064751_7e6301.webp",
-    "localImage": "/media/img/hunt-seamaster-planet-ocean-600m-3.webp",
-    "confidence": 85,
-    "matchReasons": [
-      "marca:Omega",
-      "fabrica:VSF",
-      "caca-agentica",
-      "Same page and variant. Gallery image (933KB, probably a close-up); fetch confirmed image/webp."
-    ],
-    "factoryVerified": true,
-    "tags": [
-      "hunt",
-      "clean"
-    ],
-    "collectedAt": "2026-11-23T21:10:11.607Z",
-    "mediaType": "image",
-    "entity": {
-      "kind": "model",
-      "key": "Seamaster Planet Ocean 600M"
-    },
-    "quality": {
-      "width": null,
-      "height": null,
-      "hasWatermark": false,
-      "sourceTier": 1
-    }
-  },
-  {
-    "id": "hunt-seamaster-planet-ocean-600m-1",
-    "model": "Seamaster Planet Ocean 600M",
-    "brand": "Omega",
-    "factory": "VSF",
-    "type": "imagem",
-    "status": "validado",
-    "title": "Omega Seamaster Planet Ocean 600M — thevsfactory.com",
-    "source": "thevsfactory.com",
-    "sourceDomain": "thevsfactory.com",
-    "image": "https://thevsfactory.com/wp-content/uploads/2026/06/i1694185438_3406_0-1.jpg",
-    "localImage": "/media/img/hunt-seamaster-planet-ocean-600m-1.jpg",
-    "confidence": 85,
-    "matchReasons": [
-      "marca:Omega",
-      "fabrica:VSF",
-      "caca-agentica",
-      "Imagem principal (link de compartilhamento) da página VSF intitulada 'Planet Ocean 600M 43.5mm Black/Orange Dial (215.32.44.21.01.001) – DD8900'; texto confirma mostrador preto com numerais laranja, bisel cerâmico preto, borracha. Validada image/jpeg 476.6KB; marca d'água não verificada visualmente."
-    ],
-    "factoryVerified": true,
-    "tags": [
-      "hunt",
-      "clean"
-    ],
-    "collectedAt": "2026-11-30T23:13:11.948Z",
-    "mediaType": "image",
-    "entity": {
-      "kind": "model",
-      "key": "Seamaster Planet Ocean 600M"
-    },
-    "quality": {
-      "width": null,
-      "height": null,
-      "hasWatermark": false,
-      "sourceTier": 1
-    }
-  },
-  {
-    "id": "hunt-seamaster-planet-ocean-600m-2",
-    "model": "Seamaster Planet Ocean 600M",
-    "brand": "Omega",
-    "factory": "VSF",
-    "type": "imagem",
-    "status": "validado",
-    "title": "Omega Seamaster Planet Ocean 600M — thevsfactory.com",
-    "source": "thevsfactory.com",
-    "sourceDomain": "thevsfactory.com",
-    "image": "https://thevsfactory.com/wp-content/uploads/2026/06/i1694185438_6340_1.jpg",
-    "localImage": "/media/img/hunt-seamaster-planet-ocean-600m-2.jpg",
-    "confidence": 85,
-    "matchReasons": [
-      "marca:Omega",
-      "fabrica:VSF",
-      "caca-agentica",
-      "Foto da galeria da mesma página de produto VSF 215.32.44.21.01.001 DD8900. Validada image/jpeg 492.3KB; marca d'água não verificada visualmente."
-    ],
-    "factoryVerified": true,
-    "tags": [
-      "hunt",
-      "clean"
-    ],
-    "collectedAt": "2026-11-30T23:13:12.267Z",
-    "mediaType": "image",
-    "entity": {
-      "kind": "model",
-      "key": "Seamaster Planet Ocean 600M"
-    },
-    "quality": {
-      "width": null,
-      "height": null,
-      "hasWatermark": false,
-      "sourceTier": 1
-    }
-  },
-  {
     "id": "st-48-tk-213206-1",
     "model": "Datejust 41 Rhodium",
     "brand": "Rolex",
@@ -73617,5 +73506,316 @@
       "py"
     ],
     "collectedAt": "2026-12-07T22:51:11.580Z"
+  },
+  {
+    "id": "hunt-seamaster-planet-ocean-600m-1",
+    "model": "Seamaster Planet Ocean 600M",
+    "brand": "Omega",
+    "factory": "VSF",
+    "type": "imagem",
+    "status": "validado",
+    "title": "Omega Seamaster Planet Ocean 600M — holloshoe.com",
+    "source": "holloshoe.com",
+    "sourceDomain": "holloshoe.com",
+    "image": "https://holloshoe.com/cdn/shop/files/Omega-Seamaster-Planet-Ocea-600M_1.jpg?v=1772720162&width=1946",
+    "localImage": "/media/img/hunt-seamaster-planet-ocean-600m-1.jpg",
+    "confidence": 70,
+    "matchReasons": [
+      "marca:Omega",
+      "fabrica:VSF",
+      "caca-agentica",
+      "Page title: 'Omega Seamaster Planet Ocean 600M Ref. 215.30.44.21.01.002 – Steel, Black Dial & Orange Accents'. Page calls it a '1:1 Super Clone' and 'not an authentic Omega', with a claimed calibre 8900. Fetch returned image/jpeg (119KB). Factory not named; content and watermark not visually checked."
+    ],
+    "factoryVerified": false,
+    "tags": [
+      "hunt",
+      "clean"
+    ],
+    "collectedAt": "2026-12-15T06:31:25.937Z",
+    "mediaType": "image",
+    "entity": {
+      "kind": "model",
+      "key": "Seamaster Planet Ocean 600M"
+    },
+    "quality": {
+      "width": null,
+      "height": null,
+      "hasWatermark": false,
+      "sourceTier": 2
+    }
+  },
+  {
+    "id": "hunt-seamaster-planet-ocean-600m-2",
+    "model": "Seamaster Planet Ocean 600M",
+    "brand": "Omega",
+    "factory": "VSF",
+    "type": "imagem",
+    "status": "validado",
+    "title": "Omega Seamaster Planet Ocean 600M — holloshoe.com",
+    "source": "holloshoe.com",
+    "sourceDomain": "holloshoe.com",
+    "image": "https://holloshoe.com/cdn/shop/files/Omega-Seamaster-Planet-Ocea-600M_2.jpg?v=1772720162&width=1946",
+    "localImage": "/media/img/hunt-seamaster-planet-ocean-600m-2.jpg",
+    "confidence": 70,
+    "matchReasons": [
+      "marca:Omega",
+      "fabrica:VSF",
+      "caca-agentica",
+      "Same product gallery (215.30.44.21.01.002 black dial/orange). Fetch returned image/jpeg (87KB). Content and watermark not visually checked."
+    ],
+    "factoryVerified": false,
+    "tags": [
+      "hunt",
+      "clean"
+    ],
+    "collectedAt": "2026-12-15T06:31:25.963Z",
+    "mediaType": "image",
+    "entity": {
+      "kind": "model",
+      "key": "Seamaster Planet Ocean 600M"
+    },
+    "quality": {
+      "width": null,
+      "height": null,
+      "hasWatermark": false,
+      "sourceTier": 2
+    }
+  },
+  {
+    "id": "hunt-seamaster-planet-ocean-600m-3",
+    "model": "Seamaster Planet Ocean 600M",
+    "brand": "Omega",
+    "factory": "VSF",
+    "type": "imagem",
+    "status": "validado",
+    "title": "Omega Seamaster Planet Ocean 600M — holloshoe.com",
+    "source": "holloshoe.com",
+    "sourceDomain": "holloshoe.com",
+    "image": "https://holloshoe.com/cdn/shop/files/Omega-Seamaster-Planet-Ocea-600M_3.jpg?v=1772720162&width=1946",
+    "localImage": "/media/img/hunt-seamaster-planet-ocean-600m-3.jpg",
+    "confidence": 70,
+    "matchReasons": [
+      "marca:Omega",
+      "fabrica:VSF",
+      "caca-agentica",
+      "Same product gallery. URL listed on the page but this file was NOT fetched to check content-type; drop it if the deterministic download step fails."
+    ],
+    "factoryVerified": false,
+    "tags": [
+      "hunt",
+      "clean"
+    ],
+    "collectedAt": "2026-12-15T06:31:26.231Z",
+    "mediaType": "image",
+    "entity": {
+      "kind": "model",
+      "key": "Seamaster Planet Ocean 600M"
+    },
+    "quality": {
+      "width": null,
+      "height": null,
+      "hasWatermark": false,
+      "sourceTier": 2
+    }
+  },
+  {
+    "id": "st-48-tk-215591-1",
+    "model": "Datejust 41 Rhodium",
+    "brand": "Rolex",
+    "factory": "VSF",
+    "type": "imagem",
+    "status": "validado",
+    "title": "DateJust 41 126334 R+F 1:1 Best Edition Gray Dial on Jubilee Bracelet JH3235 (Free Sprung)",
+    "source": "tkwatch.xyz",
+    "sourceDomain": "tkwatch.xyz",
+    "image": "https://image.tkwatch.xyz/2026/12/11063456/20261211_121.jpg",
+    "localImage": "/media/img/st-48-tk-215591-1.jpg",
+    "mediaType": "image",
+    "confidence": 80,
+    "matchReasons": [
+      "referencia:126334",
+      "loja-api:titulo"
+    ],
+    "factoryVerified": false,
+    "tags": [
+      "loja-api",
+      "tk"
+    ],
+    "collectedAt": "2026-12-15T06:33:03.815Z"
+  },
+  {
+    "id": "st-48-tk-215591-2",
+    "model": "Datejust 41 Rhodium",
+    "brand": "Rolex",
+    "factory": "VSF",
+    "type": "imagem",
+    "status": "validado",
+    "title": "DateJust 41 126334 R+F 1:1 Best Edition Gray Dial on Jubilee Bracelet JH3235 (Free Sprung)",
+    "source": "tkwatch.xyz",
+    "sourceDomain": "tkwatch.xyz",
+    "image": "https://image.tkwatch.xyz/2026/12/11063456/20261211_121.jpg",
+    "localImage": "/media/img/st-48-tk-215591-2.jpg",
+    "mediaType": "image",
+    "confidence": 80,
+    "matchReasons": [
+      "referencia:126334",
+      "loja-api:titulo"
+    ],
+    "factoryVerified": false,
+    "tags": [
+      "loja-api",
+      "tk"
+    ],
+    "collectedAt": "2026-12-15T06:33:03.852Z"
+  },
+  {
+    "id": "st-48-tk-215591-3",
+    "model": "Datejust 41 Rhodium",
+    "brand": "Rolex",
+    "factory": "VSF",
+    "type": "imagem",
+    "status": "validado",
+    "title": "DateJust 41 126334 R+F 1:1 Best Edition Gray Dial on Jubilee Bracelet JH3235 (Free Sprung)",
+    "source": "tkwatch.xyz",
+    "sourceDomain": "tkwatch.xyz",
+    "image": "https://image.tkwatch.xyz/2026/12/11063504/20261211_122.jpg",
+    "localImage": "/media/img/st-48-tk-215591-3.jpg",
+    "mediaType": "image",
+    "confidence": 80,
+    "matchReasons": [
+      "referencia:126334",
+      "loja-api:titulo"
+    ],
+    "factoryVerified": false,
+    "tags": [
+      "loja-api",
+      "tk"
+    ],
+    "collectedAt": "2026-12-15T06:33:03.972Z"
+  },
+  {
+    "id": "st-48-tk-215591-4",
+    "model": "Datejust 41 Rhodium",
+    "brand": "Rolex",
+    "factory": "VSF",
+    "type": "imagem",
+    "status": "validado",
+    "title": "DateJust 41 126334 R+F 1:1 Best Edition Gray Dial on Jubilee Bracelet JH3235 (Free Sprung)",
+    "source": "tkwatch.xyz",
+    "sourceDomain": "tkwatch.xyz",
+    "image": "https://image.tkwatch.xyz/2026/12/11063511/20261211_123.jpg",
+    "localImage": "/media/img/st-48-tk-215591-4.jpg",
+    "mediaType": "image",
+    "confidence": 80,
+    "matchReasons": [
+      "referencia:126334",
+      "loja-api:titulo"
+    ],
+    "factoryVerified": false,
+    "tags": [
+      "loja-api",
+      "tk"
+    ],
+    "collectedAt": "2026-12-15T06:33:04.103Z"
+  },
+  {
+    "id": "st-48-tk-214661-1",
+    "model": "Datejust 41 Rhodium",
+    "brand": "Rolex",
+    "factory": "VSF",
+    "type": "imagem",
+    "status": "validado",
+    "title": "DateJust 41 126334 TIGER 1:1 Best Edition Green Ombre Stick Dial On Jubilee Bracelet JH3235 (Free Sprung) Weighted 133g",
+    "source": "tkwatch.xyz",
+    "sourceDomain": "tkwatch.xyz",
+    "image": "https://image.tkwatch.xyz/2026/12/08063736/20261208_240.jpg",
+    "localImage": "/media/img/st-48-tk-214661-1.jpg",
+    "mediaType": "image",
+    "confidence": 80,
+    "matchReasons": [
+      "referencia:126334",
+      "loja-api:titulo"
+    ],
+    "factoryVerified": false,
+    "tags": [
+      "loja-api",
+      "tk"
+    ],
+    "collectedAt": "2026-12-15T06:33:04.225Z"
+  },
+  {
+    "id": "st-48-tk-214661-2",
+    "model": "Datejust 41 Rhodium",
+    "brand": "Rolex",
+    "factory": "VSF",
+    "type": "imagem",
+    "status": "validado",
+    "title": "DateJust 41 126334 TIGER 1:1 Best Edition Green Ombre Stick Dial On Jubilee Bracelet JH3235 (Free Sprung) Weighted 133g",
+    "source": "tkwatch.xyz",
+    "sourceDomain": "tkwatch.xyz",
+    "image": "https://image.tkwatch.xyz/2026/12/08063736/20261208_240.jpg",
+    "localImage": "/media/img/st-48-tk-214661-2.jpg",
+    "mediaType": "image",
+    "confidence": 80,
+    "matchReasons": [
+      "referencia:126334",
+      "loja-api:titulo"
+    ],
+    "factoryVerified": false,
+    "tags": [
+      "loja-api",
+      "tk"
+    ],
+    "collectedAt": "2026-12-15T06:33:04.251Z"
+  },
+  {
+    "id": "st-48-tk-214661-3",
+    "model": "Datejust 41 Rhodium",
+    "brand": "Rolex",
+    "factory": "VSF",
+    "type": "imagem",
+    "status": "validado",
+    "title": "DateJust 41 126334 TIGER 1:1 Best Edition Green Ombre Stick Dial On Jubilee Bracelet JH3235 (Free Sprung) Weighted 133g",
+    "source": "tkwatch.xyz",
+    "sourceDomain": "tkwatch.xyz",
+    "image": "https://image.tkwatch.xyz/2026/12/08063744/20261208_241.jpg",
+    "localImage": "/media/img/st-48-tk-214661-3.jpg",
+    "mediaType": "image",
+    "confidence": 80,
+    "matchReasons": [
+      "referencia:126334",
+      "loja-api:titulo"
+    ],
+    "factoryVerified": false,
+    "tags": [
+      "loja-api",
+      "tk"
+    ],
+    "collectedAt": "2026-12-15T06:33:04.378Z"
+  },
+  {
+    "id": "st-48-tk-214661-4",
+    "model": "Datejust 41 Rhodium",
+    "brand": "Rolex",
+    "factory": "VSF",
+    "type": "imagem",
+    "status": "validado",
+    "title": "DateJust 41 126334 TIGER 1:1 Best Edition Green Ombre Stick Dial On Jubilee Bracelet JH3235 (Free Sprung) Weighted 133g",
+    "source": "tkwatch.xyz",
+    "sourceDomain": "tkwatch.xyz",
+    "image": "https://image.tkwatch.xyz/2026/12/08063752/20261208_242.jpg",
+    "localImage": "/media/img/st-48-tk-214661-4.jpg",
+    "mediaType": "image",
+    "confidence": 80,
+    "matchReasons": [
+      "referencia:126334",
+      "loja-api:titulo"
+    ],
+    "factoryVerified": false,
+    "tags": [
+      "loja-api",
+      "tk"
+    ],
+    "collectedAt": "2026-12-15T06:33:04.494Z"
   }
 ]

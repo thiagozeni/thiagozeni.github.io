@@ -203,7 +203,15 @@
         "st-48-tk-213181-1",
         "st-48-tk-213181-2",
         "st-48-tk-213181-3",
-        "st-48-tk-213181-4"
+        "st-48-tk-213181-4",
+        "st-48-tk-215591-1",
+        "st-48-tk-215591-2",
+        "st-48-tk-215591-3",
+        "st-48-tk-215591-4",
+        "st-48-tk-214661-1",
+        "st-48-tk-214661-2",
+        "st-48-tk-214661-3",
+        "st-48-tk-214661-4"
       ],
       "wrongNotes": {
         "st-48-ul-145323-1": "errada: mostrador preto e bracelete Oyster",
@@ -245,7 +253,15 @@
         "st-48-tk-213181-1": "errada: mostrador verde Motif sem diamantes e pulseira Oyster em vez de Jubilee",
         "st-48-tk-213181-2": "errada: mostrador verde Motif sem diamantes e pulseira Oyster em vez de Jubilee",
         "st-48-tk-213181-3": "errada: mostrador verde Motif com índices bastão, não ródio com diamantes",
-        "st-48-tk-213181-4": "errada: mostrador verde Motif com índices bastão, não ródio com diamantes"
+        "st-48-tk-213181-4": "errada: mostrador verde Motif com índices bastão, não ródio com diamantes",
+        "st-48-tk-215591-1": "errada: mostrador ródio com índices de bastão, sem diamantes",
+        "st-48-tk-215591-2": "errada: mostrador ródio com índices de bastão, sem diamantes",
+        "st-48-tk-215591-3": "errada: mostrador ródio com índices de bastão, sem diamantes",
+        "st-48-tk-215591-4": "errada: mostrador ródio com índices de bastão, sem diamantes",
+        "st-48-tk-214661-1": "errada: mostrador verde degradê com índices de bastão, não ródio com diamantes",
+        "st-48-tk-214661-2": "errada: mostrador verde degradê com índices de bastão, não ródio com diamantes",
+        "st-48-tk-214661-3": "errada: mostrador verde degradê com índices de bastão, não ródio com diamantes",
+        "st-48-tk-214661-4": "errada: mostrador verde degradê com índices de bastão, não ródio com diamantes"
       }
     },
     "Datejust 36 Wimbledon": {
@@ -1785,7 +1801,7 @@
         "bb-18-2",
         "bb-18-1"
       ],
-      "reviewedAt": "2026-11-12T18:49:29.979Z"
+      "reviewedAt": "2026-12-15T06:32:38.666Z"
     },
     "Submersible PAM968 (Bronzo)": {
       "rank": 39,
@@ -4033,7 +4049,7 @@
         "30-superclonewatches-1tbxoft",
         "30-superluxuryreps-1peyjoj"
       ],
-      "reviewedAt": "2026-12-07T22:48:21.567Z"
+      "reviewedAt": "2026-12-15T06:32:38.666Z"
     },
     "Seamaster Planet Ocean 600M": {
       "rank": 119,
@@ -4041,12 +4057,12 @@
       "bestImageId": null,
       "reasoning": "guard determinístico rebaixou confirmação: brand-mismatch: registro=Rolex, catálogo=Omega",
       "candidateIds": [
+        "hunt-seamaster-planet-ocean-600m-3",
         "hunt-seamaster-planet-ocean-600m-2",
         "hunt-seamaster-planet-ocean-600m-1",
-        "hunt-seamaster-planet-ocean-600m-3",
         "f-119-2e19a199"
       ],
-      "reviewedAt": "2026-12-07T22:48:21.568Z"
+      "reviewedAt": "2026-12-15T06:32:38.666Z"
     },
     "Aquanaut 5167A (40mm)": {
       "rank": 102,
@@ -4059,7 +4075,7 @@
         "f-102-3eabe200",
         "f-102-076a4194"
       ],
-      "reviewedAt": "2026-12-07T22:48:21.568Z"
+      "reviewedAt": "2026-12-15T06:32:38.666Z"
     },
     "Royal Oak 15510ST": {
       "rank": 117,
@@ -4072,7 +4088,7 @@
         "f-117-61214ae0",
         "f-117-0e671be6"
       ],
-      "reviewedAt": "2026-12-07T22:48:21.568Z"
+      "reviewedAt": "2026-12-15T06:32:38.667Z"
     },
     "Royal Oak Offshore 26420 Chronograph": {
       "rank": 124,
@@ -4085,20 +4101,20 @@
         "st-124-tk-198166-2",
         "st-124-tk-198166-1"
       ],
-      "reviewedAt": "2026-12-07T22:48:21.568Z"
+      "reviewedAt": "2026-12-15T06:32:38.667Z"
     },
     "Daytona 126502 (Rolesium, mostrador esmalte branco, luneta Cerachrom antracite)": {
       "rank": 150,
-      "verdict": "incerto",
-      "bestImageId": null,
-      "reasoning": "Daytona branco c/ luneta cerâmica, mas luneta parece preta (não antracite) e não há como confirmar Rolesium; parece 126500LN",
+      "verdict": "confirmado",
+      "bestImageId": "st-150-tk-190521-2",
+      "reasoning": "Daytona em aço, mostrador e subdiais brancos, DAYTONA em vermelho, luneta Cerachrom escura (tom antracite não distinguível)",
       "candidateIds": [
         "st-150-tk-202682-1",
         "st-150-tk-190521-4",
         "st-150-tk-190521-3",
         "st-150-tk-190521-2"
       ],
-      "reviewedAt": "2026-12-07T22:48:21.568Z"
+      "reviewedAt": "2026-12-15T06:32:07.643Z"
     }
   },
   "galleryAudit": {

@@ -1,6 +1,114 @@
 {
-  "generatedAt": "2026-12-07T22:57:31.430Z",
+  "generatedAt": "2026-12-15T06:40:05.416Z",
   "runs": [
+    {
+      "stamp": "2026-12-15",
+      "startedAt": "2026-12-15T06:23:48.757Z",
+      "running": false,
+      "interrupted": false,
+      "phases": [
+        {
+          "name": "news",
+          "label": "Notícias (bbtwatch)",
+          "status": "ok",
+          "startedAt": "2026-12-15T06:23:48.805Z",
+          "finishedAt": "2026-12-15T06:24:06.580Z",
+          "secs": 18,
+          "failures": [],
+          "warnings": [
+            {
+              "step": "news-stale",
+              "detail": "notícias dormentes — artigo mais recente é de 2026-10-14 (> 30 dias)",
+              "at": "2026-12-15T06:24:06.558Z"
+            }
+          ]
+        },
+        {
+          "name": "vitrine",
+          "label": "vitrine",
+          "status": "ok",
+          "startedAt": "2026-12-15T06:24:06.580Z",
+          "finishedAt": "2026-12-15T06:24:06.679Z",
+          "secs": 0,
+          "failures": [],
+          "warnings": []
+        },
+        {
+          "name": "discover",
+          "label": "Descoberta de mercado",
+          "status": "ok",
+          "startedAt": "2026-12-15T06:24:06.679Z",
+          "finishedAt": "2026-12-15T06:25:08.566Z",
+          "secs": 62,
+          "failures": [],
+          "warnings": []
+        },
+        {
+          "name": "radar",
+          "label": "Radar de mercado",
+          "status": "ok",
+          "startedAt": "2026-12-15T06:25:08.566Z",
+          "finishedAt": "2026-12-15T06:30:29.622Z",
+          "secs": 321,
+          "failures": [],
+          "warnings": []
+        },
+        {
+          "name": "hunt",
+          "label": "Caça de mídia",
+          "status": "ok",
+          "startedAt": "2026-12-15T06:30:29.622Z",
+          "finishedAt": "2026-12-15T06:31:26.301Z",
+          "secs": 57,
+          "failures": [],
+          "warnings": []
+        },
+        {
+          "name": "curate",
+          "label": "Curadoria (revisão visual)",
+          "status": "ok",
+          "startedAt": "2026-12-15T06:31:26.301Z",
+          "finishedAt": "2026-12-15T06:38:11.636Z",
+          "secs": 405,
+          "failures": [],
+          "warnings": []
+        },
+        {
+          "name": "refresh",
+          "label": "Re-pesquisa de evidência",
+          "status": "ok",
+          "startedAt": "2026-12-15T06:38:11.636Z",
+          "finishedAt": "2026-12-15T06:39:45.316Z",
+          "secs": 94,
+          "failures": [],
+          "warnings": []
+        },
+        {
+          "name": "rescore",
+          "label": "Re-score",
+          "status": "ok",
+          "startedAt": "2026-12-15T06:39:45.316Z",
+          "finishedAt": "2026-12-15T06:39:45.581Z",
+          "secs": 0,
+          "failures": [],
+          "warnings": []
+        },
+        {
+          "name": "gate",
+          "label": "Gate + commit",
+          "status": "ok",
+          "startedAt": "2026-12-15T06:39:45.581Z",
+          "finishedAt": "2026-12-15T06:40:05.055Z",
+          "secs": 19,
+          "failures": [],
+          "warnings": []
+        }
+      ],
+      "coveragePct": 99,
+      "commit": "5a9d3ae",
+      "finishedAt": "2026-12-15T06:40:05.055Z",
+      "secs": 976
+    },
     {
       "stamp": "2026-12-07",
       "startedAt": "2026-12-07T22:40:00.442Z",
@@ -105,7 +213,7 @@
         }
       ],
       "coveragePct": 99,
-      "commit": "7ba05a3",
+      "commit": null,
       "finishedAt": "2026-12-07T22:57:30.521Z",
       "secs": 1050
     },
@@ -794,163 +902,6 @@
       "commit": null,
       "finishedAt": "2026-11-09T20:00:04.491Z",
       "secs": 1218
-    },
-    {
-      "stamp": "2026-11-02",
-      "startedAt": "2026-11-02T19:20:45.947Z",
-      "running": false,
-      "interrupted": false,
-      "phases": [
-        {
-          "name": "news",
-          "label": "Notícias (bbtwatch)",
-          "status": "ok",
-          "startedAt": "2026-11-02T19:20:45.984Z",
-          "finishedAt": "2026-11-02T19:20:48.967Z",
-          "secs": 3,
-          "failures": [],
-          "warnings": []
-        },
-        {
-          "name": "vitrine",
-          "label": "vitrine",
-          "status": "ok",
-          "startedAt": "2026-11-02T19:20:48.967Z",
-          "finishedAt": "2026-11-02T19:20:49.108Z",
-          "secs": 0,
-          "failures": [],
-          "warnings": []
-        },
-        {
-          "name": "discover",
-          "label": "Descoberta de mercado",
-          "status": "falhou",
-          "startedAt": "2026-11-02T19:20:49.108Z",
-          "finishedAt": "2026-11-02T19:20:51.565Z",
-          "secs": 2,
-          "failures": [
-            {
-              "step": "discover-agent",
-              "detail": null,
-              "at": "2026-11-02T19:20:51.463Z"
-            },
-            {
-              "step": "discover-capture",
-              "detail": null,
-              "at": "2026-11-02T19:20:51.533Z"
-            }
-          ],
-          "warnings": []
-        },
-        {
-          "name": "radar",
-          "label": "Radar de mercado",
-          "status": "falhou",
-          "startedAt": "2026-11-02T19:20:51.565Z",
-          "finishedAt": "2026-11-02T19:23:40.590Z",
-          "secs": 169,
-          "failures": [
-            {
-              "step": "radar-agent",
-              "detail": null,
-              "at": "2026-11-02T19:20:53.270Z"
-            },
-            {
-              "step": "radar-capture",
-              "detail": null,
-              "at": "2026-11-02T19:20:53.346Z"
-            }
-          ],
-          "warnings": []
-        },
-        {
-          "name": "hunt",
-          "label": "Caça de mídia",
-          "status": "falhou",
-          "startedAt": "2026-11-02T19:23:40.591Z",
-          "finishedAt": "2026-11-02T19:23:44.141Z",
-          "secs": 4,
-          "failures": [
-            {
-              "step": "hunt-capture",
-              "detail": "alerta: lista de espera — 25/25 referências conferidas em 7 lojas, 16 avistamento(s), 25 erro(s) de loja (sci: 25).",
-              "at": "2026-11-02T19:23:44.039Z"
-            },
-            {
-              "step": "hunt-out",
-              "detail": "alerta: lista de espera — 25/25 referências conferidas em 7 lojas, 16 avistamento(s), 25 erro(s) de loja (sci: 25).",
-              "at": "2026-11-02T19:23:44.079Z"
-            }
-          ],
-          "warnings": []
-        },
-        {
-          "name": "curate",
-          "label": "Curadoria (revisão visual)",
-          "status": "falhou",
-          "startedAt": "2026-11-02T19:23:44.142Z",
-          "finishedAt": "2026-11-02T19:25:53.109Z",
-          "secs": 129,
-          "failures": [
-            {
-              "step": "curate-loop",
-              "detail": null,
-              "at": "2026-11-02T19:23:46.132Z"
-            },
-            {
-              "step": "store-media-check",
-              "detail": null,
-              "at": "2026-11-02T19:25:13.058Z"
-            },
-            {
-              "step": "alerta-check",
-              "detail": "curl: (22) The requested URL returned error: 410",
-              "at": "2026-11-02T19:25:53.017Z"
-            }
-          ],
-          "warnings": []
-        },
-        {
-          "name": "refresh",
-          "label": "Re-pesquisa de evidência",
-          "status": "falhou",
-          "startedAt": "2026-11-02T19:25:53.110Z",
-          "finishedAt": "2026-11-02T19:25:56.847Z",
-          "secs": 4,
-          "failures": [
-            {
-              "step": "refresh-capture",
-              "detail": null,
-              "at": "2026-11-02T19:25:56.808Z"
-            }
-          ],
-          "warnings": []
-        },
-        {
-          "name": "rescore",
-          "label": "Re-score",
-          "status": "ok",
-          "startedAt": "2026-11-02T19:25:56.848Z",
-          "finishedAt": "2026-11-02T19:25:57.154Z",
-          "secs": 0,
-          "failures": [],
-          "warnings": []
-        },
-        {
-          "name": "gate",
-          "label": "Gate + commit",
-          "status": "ok",
-          "startedAt": "2026-11-02T19:25:57.154Z",
-          "finishedAt": "2026-11-02T19:26:15.944Z",
-          "secs": 19,
-          "failures": [],
-          "warnings": []
-        }
-      ],
-      "coveragePct": 99,
-      "commit": null,
-      "finishedAt": "2026-11-02T19:26:15.944Z",
-      "secs": 330
     }
   ]
 }

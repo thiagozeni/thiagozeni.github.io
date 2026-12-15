@@ -1,0 +1,53 @@
+{
+  "stamp": "2026-12-15",
+  "previousStamp": "2026-12-07",
+  "newModels": [],
+  "removedModels": [],
+  "scoreChanges": [
+    {
+      "rank": 150,
+      "from": 7.98,
+      "to": 8.28,
+      "delta": 0.3
+    }
+  ],
+  "confidenceChanges": [
+    {
+      "rank": 150,
+      "from": 63,
+      "to": 76
+    }
+  ],
+  "newMedia": [
+    {
+      "rank": 48,
+      "count": 8
+    },
+    {
+      "rank": 119,
+      "count": 1
+    }
+  ],
+  "newNews": [
+    "https://www.bbtwatch.com/en/dj/70054.html",
+    "https://www.bbtwatch.com/en/dj/80671.html",
+    "https://www.bbtwatch.com/en/dj/80650.html",
+    "https://www.bbtwatch.com/en/dj/70092.html",
+    "https://www.bbtwatch.com/en/dj/67304.html",
+    "https://www.bbtwatch.com/en/dj/25396.html",
+    "https://www.bbtwatch.com/en/dj/57476.html",
+    "https://www.bbtwatch.com/en/dj/9557.html",
+    "https://www.bbtwatch.com/en/dj/9002.html",
+    "https://www.bbtwatch.com/en/dj/9205.html",
+    "https://www.bbtwatch.com/en/dj/9235.html",
+    "https://www.bbtwatch.com/en/dj/9332.html",
+    "https://www.bbtwatch.com/en/dj/9401.html",
+    "https://www.bbtwatch.com/en/dj/8775.html"
+  ],
+  "summary": {
+    "newModels": 0,
+    "scoreChanges": 1,
+    "newMedia": 9,
+    "newNews": 14
+  }
+}

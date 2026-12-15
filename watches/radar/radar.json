@@ -1,6 +1,387 @@
 {
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-15",
   "items": [
+    {
+      "id": "2026-12-13-rich-126710blro-v2",
+      "date": "2026-12-13",
+      "kind": "comparativo",
+      "tone": "neutro",
+      "brand": "Rolex",
+      "model": "GMT-Master II 126710BLRO (Pepsi)",
+      "factory": "RICH",
+      "title": "RICH Pepsi V2 (JH3285 free-sprung): por fora igual ao Clean V3, com pitting no anel da luneta",
+      "summary": "Lado a lado, o RICH V2 e o Clean V3 têm o mesmo código de pulseira (F6U) e aparência quase idêntica. A vantagem do RICH é o movimento, com traçado limpo e amplitude alta. Fotos de QC mostraram pitting no anel da luneta.",
+      "catalogRank": 19,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/review-rich-factory-rolex-gmt-master-ii-126710blro-pepsi-v2-jh3285-free-sprung.11050722/",
+          "title": "Review: RICH Factory Rolex GMT-Master II 126710BLRO Pepsi V2 (JH3285 Free Sprung)",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "enthusiast"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-f17-panerai-sub40mm",
+      "date": "2026-12-12",
+      "kind": "fabrica",
+      "tone": "neutro",
+      "brand": "Panerai",
+      "model": "",
+      "factory": "F17",
+      "title": "Revendedor oferece fábrica desconhecida 'F17' para Panerai abaixo de 40mm",
+      "summary": "Um revendedor indicou a 'F17 Factory' para Panerai pequenos. Os membros do fórum disseram nunca ter ouvido falar dela. Ainda não há nenhum histórico na comunidade, e a VSF só faz PAMs de 42 e 44mm.",
+      "catalogRank": null,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/f17-factory-pams.11060076/",
+          "title": "F17 Factory PAMs",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-indefinida-26238-4404-v1",
+      "date": "2026-12-12",
+      "kind": "defeito",
+      "tone": "negativo",
+      "brand": "Audemars Piguet",
+      "model": "Royal Oak Offshore 42mm 26238 (calibre 4404)",
+      "factory": "Indefinida",
+      "title": "Clone do ROO 26238 com 4404 tem fonte da data e tom do mostrador errados",
+      "summary": "Comparado ao genuíno, o V1 usa a fonte de data recente, quando o genuíno usa a clássica, e o círculo é mais grosso. O cinza do mostrador também parece errado, e os compradores estão esperando um V2. O trecho do fórum não diz qual é a fábrica.",
+      "catalogRank": null,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/ap-26238-with-4404-super-clone.11053732/",
+          "title": "AP 26238 with 4404 super clone",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-iwf-iwc-top-gun-69380",
+      "date": "2026-12-12",
+      "kind": "lancamento",
+      "tone": "positivo",
+      "brand": "IWC",
+      "model": "Pilot's Watch Chronograph TOP GUN (cerâmica preta/branca/azul) e Petronas",
+      "factory": "IWF",
+      "title": "IW Factory lança cronógrafos IWC TOP GUN de cerâmica com calibre 69380",
+      "summary": "A IWF lançou a série TOP GUN em cerâmica de três cores com o cronógrafo integrado 69380. Uma foto de QC mostrou o 'Petronas' com o peso do genuíno de titânio, cerca de 15g a menos que um 3881 de aço, o que indica caixa de titânio real.",
+      "catalogRank": null,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/iwf-releasing-iwc-pilot-chronos.11058693/",
+          "title": "IWF Releasing IWC Pilot Chronos",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-indefinida-tudor-bb-chrono-pink",
+      "date": "2026-12-12",
+      "kind": "defeito",
+      "tone": "negativo",
+      "brand": "Tudor",
+      "model": "Black Bay Chrono (mostrador rosa)",
+      "factory": "Indefinida",
+      "title": "Black Bay Chrono rosa: data fora do centro é ponto fraco recorrente",
+      "summary": "No QC, o '28' aparecia descentralizado na janela de data, e o timegrapher marcou +18 s/d com 306° de amplitude. Um membro experiente disse já ter visto datas descentralizadas várias vezes nesse modelo.",
+      "catalogRank": null,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/qc-pic-tudor-black-bay-chrono-pink.11060041/",
+          "title": "QC pic - Tudor Black Bay Chrono Pink",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-v7f-iw356502-doa",
+      "date": "2026-12-12",
+      "kind": "defeito",
+      "tone": "negativo",
+      "brand": "IWC",
+      "model": "Portofino IW356502 (preto)",
+      "factory": "V7F",
+      "title": "V7F Portofino IW356502 chega parado e não funciona após dar corda",
+      "summary": "Mesmo testado pelo revendedor, o relógio não anda depois de mais de 40 voltas de corda e faz um ruído de raspagem em vez de cliques. A suspeita é um parafuso solto da presilha da caixa travando o balanço.",
+      "catalogRank": null,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/v7f-portofino-iw356502-arrived-dead-wont-start-after-winding.11060072/",
+          "title": "V7F Portofino IW356502 arrived dead - won't start after winding",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-vsf-pam1074-doa",
+      "date": "2026-12-12",
+      "kind": "defeito",
+      "tone": "negativo",
+      "brand": "Panerai",
+      "model": "PAM 1074",
+      "factory": "VSF",
+      "title": "VSF PAM 1074 para de funcionar 5 minutos após a entrega",
+      "summary": "Entregue no Reino Unido, o relógio teve dificuldade para funcionar e parou após 5 minutos. Ponteiro e movimento não reagem à corda, e o revendedor pediu envio a Hong Kong para reparo. É o segundo caso VSF/V7F de chegada com defeito na semana.",
+      "catalogRank": null,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/watch-from-a-td-not-working.11060066/",
+          "title": "Watch from a TD not working",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-ghf-jlc-master-control-perpetual",
+      "date": "2026-12-12",
+      "kind": "defeito",
+      "tone": "negativo",
+      "brand": "Jaeger-LeCoultre",
+      "model": "Master Control Chronometre Perpetual Calendar",
+      "factory": "GH",
+      "title": "GH JLC Master Control Perpétuo: ponteiro das horas trava e data muda às 18h",
+      "summary": "Menos de um dia após a entrega, o ponteiro das horas travou no 8 enquanto o dos minutos girava. Quando voltou a andar, a data passou a mudar às 18h em vez da meia-noite, sinal de roda das horas patinando.",
+      "catalogRank": null,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/gh-factory-jlc-master-master-control-chronometre-perpetual-calendar.11054896/",
+          "title": "GH Factory JLC Master Control Chronometre Perpetual Calendar",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-rich-126610ln-movimento",
+      "date": "2026-12-12",
+      "kind": "defeito",
+      "tone": "negativo",
+      "brand": "Rolex",
+      "model": "Submariner Date 126610LN",
+      "factory": "RICH",
+      "title": "RICH Sub 126610LN precisa de movimento novo, e a troca por DD3235 muda a fonte da data",
+      "summary": "O movimento de um RICH Sub V2 falhou e foi trocado por um DD3235 de reposição. Depois disso, a fonte da data ficou visivelmente mais grossa que a das rodas de data originais da RICH.",
+      "catalogRank": 1,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/review-rich-rolex-submariner-126610ln.11046242/",
+          "title": "REVIEW: RICH Rolex Submariner 126610LN",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "enthusiast"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-a9-rm061-vaucher",
+      "date": "2026-12-12",
+      "kind": "comparativo",
+      "tone": "neutro",
+      "brand": "Richard Mille",
+      "model": "RM 061 (Monochrome, All Black, carbono branco)",
+      "factory": "A9 Studio",
+      "title": "A9 Studio RM061: pistas corrigidas, mas cerâmica cinza e NTPT ainda erram",
+      "summary": "A A9 Studio é citada como a única com a linha RM061 completa em movimento tipo Vaucher, e a largura das 'pistas' agora está correta. Continuam errados o tom da cerâmica cinza e o NTPT, com linhas pretas finas demais e pouco degradê.",
+      "catalogRank": null,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/a9-studio-rm061-vaucher-all-variants-released.11045373/",
+          "title": "A9 Studio RM061 Vaucher: All Variants Released",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "enthusiast"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-octa-26240",
+      "date": "2026-12-12",
+      "kind": "comparativo",
+      "tone": "neutro",
+      "brand": "Audemars Piguet",
+      "model": "Royal Oak Chronograph 26240 (incl. 26240CE)",
+      "factory": "OCTA",
+      "title": "OCTA 26240: anéis dos submostradores bons, mas tapisserie achatada",
+      "summary": "Fotos na mão, incluindo mostradores branco, roxo e preto, mostram anéis de submostrador bons e acabamento de movimento nítido. As pirâmides da tapisserie, porém, saem achatadas, sem o topo truncado do genuíno, e o sunburst gerou dúvidas.",
+      "catalogRank": 90,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/octa-factory-ap-royal-oak-chronograph-26240.11052246/",
+          "title": "OCTA Factory AP Royal Oak Chronograph 26240",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "enthusiast"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-umi-5712-1a-versoes",
+      "date": "2026-12-12",
+      "kind": "versao",
+      "tone": "neutro",
+      "brand": "Patek Philippe",
+      "model": "Nautilus 5712/1A-001",
+      "factory": "UMI",
+      "title": "UMI 5712/1A vendido em versões modulares, e nem a comunidade sabe quantas são",
+      "summary": "A versão 'Ultimate' traz balanço free-sprung de 4 pesos, caixa CNC 5 eixos em 316L e fundo travado por parafuso. Os membros divergem entre 3 e 7 versões, montadas por módulo, sem uma especificação fixa.",
+      "catalogRank": 61,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/%E2%9C%A8%F0%9F%94%A5umi-super-factory-ultimate-version-of-patek-philippe-nautilus-5712-1a-001-%E2%9C%A8%F0%9F%94%A5.11051773/",
+          "title": "UMI Super Factory Ultimate Version of Patek Philippe Nautilus 5712/1A-001",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-bbf-5711-caixa-5723-5711p",
+      "date": "2026-12-12",
+      "kind": "versao",
+      "tone": "neutro",
+      "brand": "Patek Philippe",
+      "model": "Nautilus 5711 (aço), 5723 e 5711P cravejado",
+      "factory": "BBF",
+      "title": "BBF atualiza a caixa do 5711 de aço e entra no 5723 e no 5711P cravejado",
+      "summary": "A BBF mudou o formato da caixa do 5711 de aço e lançou o 5723 e o 5711P cravejado. Um membro relatou ter ouvido que 'não são bons', e não se sabe se as versões de ouro têm peso adicionado.",
+      "catalogRank": null,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/new-5711-bbf-factory.11014697/",
+          "title": "New 5711 BBF factory",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-indefinida-126610ln-coroa",
+      "date": "2026-12-12",
+      "kind": "defeito",
+      "tone": "negativo",
+      "brand": "Rolex",
+      "model": "Submariner Date 126610LN",
+      "factory": "Indefinida",
+      "title": "Sub 126610LN: rosca da coroa e do tubo falha em 5 meses",
+      "summary": "O relógio passou no QC, mas a coroa já rosqueava áspera. Após 5 meses ela não trava mais e salta para fora. O revendedor mandou só coroa e haste, e falta o tubo da caixa (5,3mm), defeito que foto de QC não detecta.",
+      "catalogRank": null,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/andiot-submariner-126610ln-purchase.11049688/",
+          "title": "Andiot Submariner 126610LN purchase",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-custom-126502-peso",
+      "date": "2026-12-11",
+      "kind": "comparativo",
+      "tone": "negativo",
+      "brand": "Rolex",
+      "model": "Daytona 126502 (Rolesium)",
+      "factory": "QF",
+      "title": "Daytona 126502: builds de fábrica são leves demais frente ao genuíno",
+      "summary": "Os builds de réplica usam base de aço de 141 a 144g, como a QF, enquanto o genuíno é bem mais pesado que um Daytona Panda de aço. Membros estimam cerca de 150g, e o peso seria o principal indício na mão.",
+      "catalogRank": 150,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/from-a-heavy-fantasy-concept-to-rolesium-reality-%E2%80%94-my-custom-126502-build.11060009/",
+          "title": "From a Heavy Fantasy Concept to Rolesium Reality — My Custom 126502 Build",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "enthusiast"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-a7-portofino-desmontagem",
+      "date": "2026-12-10",
+      "kind": "comparativo",
+      "tone": "positivo",
+      "brand": "IWC",
+      "model": "Portofino Automatic 40mm (mostrador branco)",
+      "factory": "A7 (ex-V7)",
+      "title": "Desmontagem do Portofino A7 (ex-V7): espessura de 9,5mm igual à do genuíno",
+      "summary": "O paquímetro marcou 9,5mm, compatível com o genuíno, e o mostrador tem impressão em relevo. O Seagull 2892 deu +6 a +8 s/d com cerca de 280° de amplitude, e há opção SW300. Indício sem abrir a caixa: no 2892 a data avança girando a coroa para baixo, enquanto clones genéricos com 9015 avançam girando para cima.",
+      "catalogRank": null,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://www.bssysu.com/4271.html",
+          "title": "拆完这只A7柏涛菲诺，有些细节不拆开还真看不到",
+          "site": "bssysu.com",
+          "type": "comparativo",
+          "bias": "reseller"
+        },
+        {
+          "url": "https://forum.replica-watch.info/threads/v7f-portofino-iw356502-arrived-dead-wont-start-after-winding.11060072/",
+          "title": "V7F Portofino IW356502 arrived dead - won't start after winding",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-3kf-parmigiani-tonda-1950-lune",
+      "date": "2026-12-10",
+      "kind": "lancamento",
+      "tone": "neutro",
+      "brand": "Parmigiani Fleurier",
+      "model": "Tonda 1950 Lune (PFC284-1000200)",
+      "factory": "3KF",
+      "title": "3KF lança Parmigiani Tonda 1950 Lune, o primeiro super clone da marca",
+      "summary": "A 3KF lançou o Tonda 1950 com fase da lua, e membros postaram fotos do mostrador branco, do perfil e do movimento ao lado do genuíno. O genuíno usa o calibre PF7080 com micro-rotor de platina a 21.600 alt/h.",
+      "catalogRank": null,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/3kf-releasing-parmigiani-fleurier-tonda-1950-moonphase.11058480/",
+          "title": "3KF Releasing Parmigiani Fleurier Tonda 1950 Moonphase!",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "enthusiast"
+        }
+      ]
+    },
     {
       "id": "2026-11-30-vsf-226570-vs-arf",
       "date": "2026-11-30",
@@ -266,50 +647,6 @@
         {
           "url": "https://forum.replica-watch.info/threads/review-smf-factory-omega-speedmaster-professional-white-dial-v2-ref-310-30-42-50-04-001.11059003/",
           "title": "Review: SMF Factory Omega Speedmaster Professional \"White Dial\" V2",
-          "site": "forum.replica-watch.info",
-          "type": "forum",
-          "bias": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-27-3kf-parmigiani-tonda-1950-moonphase",
-      "date": "2026-11-27",
-      "kind": "lancamento",
-      "tone": "negativo",
-      "brand": "Parmigiani Fleurier",
-      "model": "Tonda 1950 Moonphase",
-      "factory": "3KF (atribuição contestada)",
-      "title": "Tonda 1950 Moonphase 'da 3KF' tem combinações de fantasia",
-      "summary": "Membros apontam que quase todas as combinações de metal e mostrador não existem no genuíno. Revendedores consultados dizem que é '3KF falso', e ainda não há review.",
-      "catalogRank": null,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://forum.replica-watch.info/threads/3kf-releasing-parmigiani-fleurier-tonda-1950-moonphase.11058480/",
-          "title": "3KF Releasing Parmigiani Fleurier Tonda 1950 Moonphase!",
-          "site": "forum.replica-watch.info",
-          "type": "forum",
-          "bias": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-26-iwf-iwc-pilot-chrono-top-gun",
-      "date": "2026-11-26",
-      "kind": "lancamento",
-      "tone": "neutro",
-      "brand": "IWC",
-      "model": "Pilot's Watch Chronograph / TOP GUN cerâmica",
-      "factory": "IWF",
-      "title": "IW Factory lança cronógrafos IWC Pilot e TOP GUN",
-      "summary": "A série TOP GUN em cerâmica (preta, branca e azul) usa o movimento integrado '69380' e o Pilot Chronograph (borracha ou aço) usa o '69385'. No QC, os membros confirmaram que o lume está correto (o genuíno só ilumina os ponteiros e os índices 12/3/6/9), mas notaram que o '8' da data parece grosso.",
-      "catalogRank": null,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://forum.replica-watch.info/threads/iwf-releasing-iwc-pilot-chronos.11058693/",
-          "title": "IWF Releasing IWC Pilot Chronos",
           "site": "forum.replica-watch.info",
           "type": "forum",
           "bias": "neutral"
@@ -3610,225 +3947,6 @@
           "title": "[NEW RELEASE] P1 FACTORY 5990 and 5968",
           "site": "forum.replica-watch.info",
           "type": "forum",
-          "bias": "enthusiast"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-21-ppf-mks-vc222",
-      "date": "2026-09-21",
-      "kind": "comparativo",
-      "tone": "neutro",
-      "brand": "Vacheron Constantin",
-      "model": "Historiques 222 (azul)",
-      "factory": "PPF",
-      "title": "VC 222: PPF melhora o lume e a fonte da data, mas segue com falhas; MKS como alternativa",
-      "summary": "O PPF deixou o lume menos rosado e trocou a fonte da data, mas o formato dos números ainda está errado. O MKS tem textura fosca mais marcada, lume levemente esverdeado e eixo central dos ponteiros grande demais. Os dois usam o mesmo movimento-base com placas extras, não um super clone de verdade.",
-      "catalogRank": null,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://www.susanreviews.com/2026/09/21/vc-222-ppf-vs-mks/",
-          "title": "VC 222 PPF vs MKS",
-          "site": "susanreviews.com",
-          "type": "blog",
-          "bias": "enthusiast"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-21-multi-126610-review",
-      "date": "2026-09-21",
-      "kind": "comparativo",
-      "tone": "neutro",
-      "brand": "Rolex",
-      "model": "Submariner Date 126610",
-      "factory": "ARF/CPLUS/QF/RICH/RWF/VSF",
-      "title": "Review em equipe do Sub 126610: RICH e VSF mais próximos do genuíno, QF por último",
-      "summary": "Quatro revisores deram notas até 340 pontos a sete versões e ao genuíno. RICH e VSF ficaram mais perto do genuíno. A QF ficou atrás, com as piores notas em caixa e luneta.",
-      "catalogRank": 1,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://forum.replica-watch.info/threads/review-who-has-the-best-sub-2026-edition-ref-126610.11046437/",
-          "title": "Review: Who has the best sub? 2026 Edition Ref. 126610",
-          "site": "forum.replica-watch.info",
-          "type": "forum",
-          "bias": "enthusiast"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-21-parmi-rm55-01",
-      "date": "2026-09-21",
-      "kind": "comparativo",
-      "tone": "neutro",
-      "brand": "Richard Mille",
-      "model": "RM 55-01",
-      "factory": "Versão Parmi",
-      "title": "RM 55-01 2026: três níveis de clone comparados",
-      "summary": "A versão Parmi tem caixa, gravações e movimento de alto nível e parafusos de titânio real. A versão intermediária tem caixa angulosa demais, fonte errada e coroa grande. A mais barata tem movimento totalmente falso. Um membro contesta o 'indistinguível': estima a Parmi em cerca de 92% do genuíno.",
-      "catalogRank": null,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://forum.replica-watch.info/threads/new-2026-parmi-rm55%E2%80%9101-is-here.11046986/",
-          "title": "New 2026 Parmi RM55-01 is Here",
-          "site": "forum.replica-watch.info",
-          "type": "forum",
-          "bias": "enthusiast"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-21-desconhecida-gmt-pepsi-parou",
-      "date": "2026-09-21",
-      "kind": "defeito",
-      "tone": "negativo",
-      "brand": "Rolex",
-      "model": "GMT-Master II Pepsi",
-      "factory": "Não informada",
-      "title": "GMT Pepsi para após seis semanas e movimento solto na caixa",
-      "summary": "Um comprador relata que o ponteiro de segundos parou seis semanas após a entrega. Com a coroa puxada, o movimento se mexia dentro da caixa. A devolução para reparo foi barrada pela alfândega chinesa.",
-      "catalogRank": null,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://forum.replica-watch.info/threads/intime-sells-me-a-defective-watch.11051106/",
-          "title": "InTime sells me a defective watch",
-          "site": "forum.replica-watch.info",
-          "type": "forum",
-          "bias": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-21-vsf-daytona-4131-falso-free-sprung",
-      "date": "2026-09-21",
-      "kind": "versao",
-      "tone": "negativo",
-      "brand": "Rolex",
-      "model": "Daytona (4131 Dandong)",
-      "factory": "VSF",
-      "title": "4131 'free-sprung' do VSF só esconde o regulador",
-      "summary": "A nova versão do Daytona do VSF só esconde um dos pinos do regulador, sem pesos no balanço, e cobra a mais por isso. Com o fundo fechado, a mudança não aparece e ainda complica a regulagem. A Susan já tinha mostrado o regulador escondido sob a ponte no 3235 e no 4131 do VS.",
-      "catalogRank": null,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://www.bssysu.com/4171.html",
-          "title": "VS厂迪通拿4131丹东机芯“无卡度”升级拆解",
-          "site": "bssysu.com",
-          "type": "reseller",
-          "bias": "reseller"
-        },
-        {
-          "url": "https://www.susanreviews.com/2026/08/24/what-will-be-the-next-move-of-vs/",
-          "title": "What will be the next move of VS?",
-          "site": "susanreviews.com",
-          "type": "blog",
-          "bias": "enthusiast"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-21-ppf-vc-222-atualizacao",
-      "date": "2026-09-21",
-      "kind": "versao",
-      "tone": "neutro",
-      "brand": "Vacheron Constantin",
-      "model": "Historiques 222 (4200H, azul)",
-      "factory": "PPF",
-      "title": "PPF corrige parcialmente o VC 222: lume menos rosado e nova fonte de data",
-      "summary": "A PPF fez duas mudanças no 222 azul: o lume ficou menos rosado e a fonte da data foi trocada. O formato dos números da data continua errado em relação ao genuíno.",
-      "catalogRank": null,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://www.susanreviews.com/2026/09/21/vc-222-ppf-vs-mks/",
-          "title": "VC 222 PPF vs MKS",
-          "site": "susanreviews.com",
-          "type": "blog",
-          "bias": "enthusiast"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-17-rwf-126500-4131",
-      "date": "2026-09-17",
-      "kind": "lancamento",
-      "tone": "neutro",
-      "brand": "Rolex",
-      "model": "Daytona 126500 Panda (4131 'free-sprung')",
-      "factory": "RWF",
-      "title": "RWF entra no Daytona 126500 com 4131 'free-sprung'",
-      "summary": "A RWF lançou o Daytona Panda e o de luneta preta com 4131 anunciado como free-sprung. Na primeira QC pública, o '6' está descentralizado, e a luneta aparece nas fotos ainda com os adesivos de proteção.",
-      "catalogRank": null,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://www.reddit.com/r/RepTimeQC/comments/1wsms3e/.rss",
-          "title": "QC Request - RWF Panda Daytona 126500 - Latest competitor to VSF",
-          "site": "reddit.com",
-          "type": "reddit",
-          "bias": "neutral"
-        },
-        {
-          "url": "https://andiotwatches.vip/",
-          "title": "Andiot – New Products (RW Daytona 4131 无卡度, 17/09)",
-          "site": "andiotwatches.vip",
-          "type": "reseller",
-          "bias": "reseller"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-15-umi-5712-free-sprung",
-      "date": "2026-09-15",
-      "kind": "versao",
-      "tone": "positivo",
-      "brand": "Patek Philippe",
-      "model": "Nautilus 5712/1A (azul)",
-      "factory": "UMI",
-      "title": "UMI 5712 traz 240 free-sprung verdadeiro e caixa CNC",
-      "summary": "O 5712 da UMI tem balanço free-sprung real, com quatro pesos visíveis, caixa CNC e degradê azul melhor que o do WS. O autor não comparou com o genuíno e diz que alguns acham as alças afiadas.",
-      "catalogRank": 61,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://www.menwatchesreview.com/2026/09/15/umi-factory-replica-patek-philippe-nautilus-5712-with-free-sprung-240-movement/",
-          "title": "Umi Factory Replica Patek Philippe Nautilus 5712 with Free-Sprung 240 Movement",
-          "site": "menwatchesreview.com",
-          "type": "blog",
-          "bias": "enthusiast"
-        },
-        {
-          "url": "https://andiotwatches.vip/",
-          "title": "Andiot – New Products (UMI5712 azul, 16/09)",
-          "site": "andiotwatches.vip",
-          "type": "reseller",
-          "bias": "reseller"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-14-a7-ingenieur-vs-v7",
-      "date": "2026-09-14",
-      "kind": "comparativo",
-      "tone": "negativo",
-      "brand": "IWC",
-      "model": "Ingenieur",
-      "factory": "A7 × V7",
-      "title": "Ingenieur da A7 tem impressão inferior à do antigo V7",
-      "summary": "Lado a lado, o Ingenieur da A7 mostra a letra U, o letreiro INGENIEUR e o SWISS MADE impressos com menos precisão que no V7 original. Também há diferenças na data e nas gravações do fecho.",
-      "catalogRank": null,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://www.susanreviews.com/2026/09/14/a7-vs-v7/",
-          "title": "A7 vs V7",
-          "site": "susanreviews.com",
-          "type": "blog",
           "bias": "enthusiast"
         }
       ]
