@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T06:32:38.809Z",
-  "totalImages": 2429,
+  "generatedAt": "2026-12-21T18:54:02.513Z",
+  "totalImages": 2437,
   "summary": {
     "models": 151,
     "verified": 142,
@@ -8,7 +8,7 @@
     "weak": 1,
     "rejected": 0,
     "missing": 0,
-    "conflictsDiscarded": 428,
+    "conflictsDiscarded": 436,
     "coveragePct": 99
   },
   "backlog": [

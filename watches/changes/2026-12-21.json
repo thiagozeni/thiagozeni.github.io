@@ -1,0 +1,27 @@
+{
+  "stamp": "2026-12-21",
+  "previousStamp": "2026-12-15",
+  "newModels": [],
+  "removedModels": [],
+  "scoreChanges": [],
+  "confidenceChanges": [],
+  "newMedia": [
+    {
+      "rank": 48,
+      "count": 8
+    },
+    {
+      "rank": 71,
+      "count": 8
+    }
+  ],
+  "newNews": [
+    "https://www.bbtwatch.com/en/dj/bdpc/138591.html"
+  ],
+  "summary": {
+    "newModels": 0,
+    "scoreChanges": 0,
+    "newMedia": 16,
+    "newNews": 1
+  }
+}

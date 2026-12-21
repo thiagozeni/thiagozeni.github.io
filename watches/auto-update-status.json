@@ -1,6 +1,108 @@
 {
-  "generatedAt": "2026-12-15T06:40:05.416Z",
+  "generatedAt": "2026-12-21T18:58:58.587Z",
   "runs": [
+    {
+      "stamp": "2026-12-21",
+      "startedAt": "2026-12-21T18:46:20.199Z",
+      "running": false,
+      "interrupted": false,
+      "phases": [
+        {
+          "name": "news",
+          "label": "Notícias (bbtwatch)",
+          "status": "ok",
+          "startedAt": "2026-12-21T18:46:20.317Z",
+          "finishedAt": "2026-12-21T18:46:23.919Z",
+          "secs": 4,
+          "failures": [],
+          "warnings": []
+        },
+        {
+          "name": "vitrine",
+          "label": "vitrine",
+          "status": "ok",
+          "startedAt": "2026-12-21T18:46:23.919Z",
+          "finishedAt": "2026-12-21T18:46:24.083Z",
+          "secs": 0,
+          "failures": [],
+          "warnings": []
+        },
+        {
+          "name": "discover",
+          "label": "Descoberta de mercado",
+          "status": "ok",
+          "startedAt": "2026-12-21T18:46:24.083Z",
+          "finishedAt": "2026-12-21T18:47:50.858Z",
+          "secs": 87,
+          "failures": [],
+          "warnings": []
+        },
+        {
+          "name": "radar",
+          "label": "Radar de mercado",
+          "status": "ok",
+          "startedAt": "2026-12-21T18:47:50.859Z",
+          "finishedAt": "2026-12-21T18:52:28.889Z",
+          "secs": 278,
+          "failures": [],
+          "warnings": []
+        },
+        {
+          "name": "hunt",
+          "label": "Caça de mídia",
+          "status": "ok",
+          "startedAt": "2026-12-21T18:52:28.889Z",
+          "finishedAt": "2026-12-21T18:53:25.708Z",
+          "secs": 57,
+          "failures": [],
+          "warnings": []
+        },
+        {
+          "name": "curate",
+          "label": "Curadoria (revisão visual)",
+          "status": "ok",
+          "startedAt": "2026-12-21T18:53:25.708Z",
+          "finishedAt": "2026-12-21T18:57:29.804Z",
+          "secs": 244,
+          "failures": [],
+          "warnings": []
+        },
+        {
+          "name": "refresh",
+          "label": "Re-pesquisa de evidência",
+          "status": "ok",
+          "startedAt": "2026-12-21T18:57:29.804Z",
+          "finishedAt": "2026-12-21T18:58:33.187Z",
+          "secs": 63,
+          "failures": [],
+          "warnings": []
+        },
+        {
+          "name": "rescore",
+          "label": "Re-score",
+          "status": "ok",
+          "startedAt": "2026-12-21T18:58:33.187Z",
+          "finishedAt": "2026-12-21T18:58:33.504Z",
+          "secs": 0,
+          "failures": [],
+          "warnings": []
+        },
+        {
+          "name": "gate",
+          "label": "Gate + commit",
+          "status": "ok",
+          "startedAt": "2026-12-21T18:58:33.504Z",
+          "finishedAt": "2026-12-21T18:58:57.555Z",
+          "secs": 24,
+          "failures": [],
+          "warnings": []
+        }
+      ],
+      "coveragePct": 99,
+      "commit": "e2030ea",
+      "finishedAt": "2026-12-21T18:58:57.555Z",
+      "secs": 757
+    },
     {
       "stamp": "2026-12-15",
       "startedAt": "2026-12-15T06:23:48.757Z",
@@ -105,7 +207,7 @@
         }
       ],
       "coveragePct": 99,
-      "commit": "5a9d3ae",
+      "commit": null,
       "finishedAt": "2026-12-15T06:40:05.055Z",
       "secs": 976
     },
@@ -800,108 +902,6 @@
       "commit": null,
       "finishedAt": "2026-11-12T19:08:42.732Z",
       "secs": 1762
-    },
-    {
-      "stamp": "2026-11-09",
-      "startedAt": "2026-11-09T19:39:46.378Z",
-      "running": false,
-      "interrupted": false,
-      "phases": [
-        {
-          "name": "news",
-          "label": "Notícias (bbtwatch)",
-          "status": "ok",
-          "startedAt": "2026-11-09T19:39:46.417Z",
-          "finishedAt": "2026-11-09T19:39:47.514Z",
-          "secs": 1,
-          "failures": [],
-          "warnings": []
-        },
-        {
-          "name": "vitrine",
-          "label": "vitrine",
-          "status": "ok",
-          "startedAt": "2026-11-09T19:39:47.514Z",
-          "finishedAt": "2026-11-09T19:39:47.666Z",
-          "secs": 0,
-          "failures": [],
-          "warnings": []
-        },
-        {
-          "name": "discover",
-          "label": "Descoberta de mercado",
-          "status": "ok",
-          "startedAt": "2026-11-09T19:39:47.666Z",
-          "finishedAt": "2026-11-09T19:41:03.008Z",
-          "secs": 75,
-          "failures": [],
-          "warnings": []
-        },
-        {
-          "name": "radar",
-          "label": "Radar de mercado",
-          "status": "ok",
-          "startedAt": "2026-11-09T19:41:03.009Z",
-          "finishedAt": "2026-11-09T19:47:13.473Z",
-          "secs": 370,
-          "failures": [],
-          "warnings": []
-        },
-        {
-          "name": "hunt",
-          "label": "Caça de mídia",
-          "status": "ok",
-          "startedAt": "2026-11-09T19:47:13.473Z",
-          "finishedAt": "2026-11-09T19:48:29.744Z",
-          "secs": 76,
-          "failures": [],
-          "warnings": []
-        },
-        {
-          "name": "curate",
-          "label": "Curadoria (revisão visual)",
-          "status": "ok",
-          "startedAt": "2026-11-09T19:48:29.744Z",
-          "finishedAt": "2026-11-09T19:58:12.846Z",
-          "secs": 583,
-          "failures": [],
-          "warnings": []
-        },
-        {
-          "name": "refresh",
-          "label": "Re-pesquisa de evidência",
-          "status": "ok",
-          "startedAt": "2026-11-09T19:58:12.846Z",
-          "finishedAt": "2026-11-09T19:59:44.572Z",
-          "secs": 92,
-          "failures": [],
-          "warnings": []
-        },
-        {
-          "name": "rescore",
-          "label": "Re-score",
-          "status": "ok",
-          "startedAt": "2026-11-09T19:59:44.572Z",
-          "finishedAt": "2026-11-09T19:59:44.894Z",
-          "secs": 0,
-          "failures": [],
-          "warnings": []
-        },
-        {
-          "name": "gate",
-          "label": "Gate + commit",
-          "status": "ok",
-          "startedAt": "2026-11-09T19:59:44.894Z",
-          "finishedAt": "2026-11-09T20:00:04.491Z",
-          "secs": 20,
-          "failures": [],
-          "warnings": []
-        }
-      ],
-      "coveragePct": 99,
-      "commit": null,
-      "finishedAt": "2026-11-09T20:00:04.491Z",
-      "secs": 1218
     }
   ]
 }

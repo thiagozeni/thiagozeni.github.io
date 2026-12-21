@@ -1,5 +1,17 @@
 [
   {
+    "stamp": "2026-12-21",
+    "previousStamp": "2026-12-15",
+    "summary": {
+      "newModels": 0,
+      "scoreChanges": 0,
+      "newMedia": 16,
+      "newNews": 1
+    },
+    "newModels": [],
+    "scoreChanges": []
+  },
+  {
     "stamp": "2026-12-15",
     "previousStamp": "2026-12-07",
     "summary": {

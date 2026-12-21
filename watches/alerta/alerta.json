@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-21",
   "items": [
     {
       "key": "rolex|134300",
@@ -60,6 +60,54 @@
       ]
     },
     {
+      "key": "rolex|126729vtnr",
+      "brand": "Rolex",
+      "ref": "126729VTNR",
+      "label": "Rolex GMT-Master II Sprite (white gold)",
+      "factories": [
+        "VSF"
+      ],
+      "stores": 4,
+      "reasons": [
+        "genuino",
+        "lojas"
+      ],
+      "genuine": {
+        "name": "GMT-Master II Sprite (white gold)",
+        "released": "2025-04"
+      },
+      "radarIds": [],
+      "firstSeen": "2026-12-21",
+      "lastSignal": "2026-12-21",
+      "status": "observacao",
+      "catalogRank": null,
+      "photos": []
+    },
+    {
+      "key": "rolex|127336",
+      "brand": "Rolex",
+      "ref": "127336",
+      "label": "Rolex Land-Dweller 40 (platinum)",
+      "factories": [
+        "BPF"
+      ],
+      "stores": 4,
+      "reasons": [
+        "genuino",
+        "lojas"
+      ],
+      "genuine": {
+        "name": "Land-Dweller 40 (platinum)",
+        "released": "2025-04"
+      },
+      "radarIds": [],
+      "firstSeen": "2026-12-15",
+      "lastSignal": "2026-12-21",
+      "status": "observacao",
+      "catalogRank": null,
+      "photos": []
+    },
+    {
       "key": "rolex|126003",
       "brand": "Rolex",
       "ref": "126003",
@@ -117,6 +165,69 @@
       ]
     },
     {
+      "key": "omega|21592462201007",
+      "brand": "Omega",
+      "ref": "215.92.46.22.01.007",
+      "label": "Omega Seamaster Planet Ocean Worldtimer (titanium)",
+      "factories": [],
+      "stores": 1,
+      "reasons": [
+        "genuino"
+      ],
+      "genuine": {
+        "name": "Seamaster Planet Ocean Worldtimer (titanium)",
+        "released": "2025-03"
+      },
+      "radarIds": [],
+      "firstSeen": "2026-12-21",
+      "lastSignal": "2026-12-21",
+      "status": "observacao",
+      "catalogRank": null,
+      "photos": []
+    },
+    {
+      "key": "rolex|126599tsa",
+      "brand": "Rolex",
+      "ref": "126599TSA",
+      "label": "Rolex Cosmograph Daytona (white gold, off-catalogue)",
+      "factories": [],
+      "stores": 1,
+      "reasons": [
+        "genuino"
+      ],
+      "genuine": {
+        "name": "Cosmograph Daytona (white gold, off-catalogue)",
+        "released": "2025-04"
+      },
+      "radarIds": [],
+      "firstSeen": "2026-12-21",
+      "lastSignal": "2026-12-21",
+      "status": "observacao",
+      "catalogRank": null,
+      "photos": []
+    },
+    {
+      "key": "rolex|127234",
+      "brand": "Rolex",
+      "ref": "127234",
+      "label": "Rolex Land-Dweller 36 (Oystersteel and white gold)",
+      "factories": [],
+      "stores": 1,
+      "reasons": [
+        "genuino"
+      ],
+      "genuine": {
+        "name": "Land-Dweller 36 (Oystersteel and white gold)",
+        "released": "2025-04"
+      },
+      "radarIds": [],
+      "firstSeen": "2026-12-21",
+      "lastSignal": "2026-12-21",
+      "status": "observacao",
+      "catalogRank": null,
+      "photos": []
+    },
+    {
       "key": "iwc|iw328910",
       "brand": "IWC",
       "ref": "IW328910",
@@ -160,27 +271,6 @@
         "/media/alerta/al-7128-1g-001-py-1.jpg",
         "/media/alerta/al-7128-1g-001-py-2.jpg"
       ]
-    },
-    {
-      "key": "rolex|127336",
-      "brand": "Rolex",
-      "ref": "127336",
-      "label": "Rolex Land-Dweller 40 (platinum)",
-      "factories": [],
-      "stores": 1,
-      "reasons": [
-        "genuino"
-      ],
-      "genuine": {
-        "name": "Land-Dweller 40 (platinum)",
-        "released": "2025-04"
-      },
-      "radarIds": [],
-      "firstSeen": "2026-12-15",
-      "lastSignal": "2026-12-15",
-      "status": "observacao",
-      "catalogRank": null,
-      "photos": []
     },
     {
       "key": "iwc|iw388121",
@@ -238,6 +328,7 @@
       "ref": "126333",
       "label": "Rolex DateJust 41 126333 SS Gray Dial Green Roman Dial",
       "factories": [
+        "ARF",
         "QF",
         "VSF"
       ],
@@ -318,7 +409,9 @@
       "status": "observacao",
       "catalogRank": null,
       "photos": [
-        "/media/alerta/al-pam1678-tk-1.jpg"
+        "/media/alerta/al-pam1678-tk-1.jpg",
+        "/media/alerta/al-pam1678-tk-2.jpg",
+        "/media/alerta/al-pam1678-tk-3.jpg"
       ]
     },
     {
@@ -363,6 +456,57 @@
       "catalogRank": null,
       "photos": [
         "/media/alerta/al-126331-tk-4.jpg"
+      ]
+    },
+    {
+      "key": "patekphilippe|5810g",
+      "brand": "Patek Philippe",
+      "ref": "5810G",
+      "label": "Patek Philippe Nautilus 5810G-001 (50 anos, mostrador azul texturizado)",
+      "factories": [
+        "PPF"
+      ],
+      "stores": 2,
+      "reasons": [
+        "lojas",
+        "radar"
+      ],
+      "genuine": null,
+      "radarIds": [
+        "2026-10-02-ppf-5810g-001",
+        "2026-10-02-ppf-5810g"
+      ],
+      "firstSeen": "2026-10-12",
+      "lastSignal": "2026-12-21",
+      "status": "observacao",
+      "catalogRank": null,
+      "photos": [
+        "/media/alerta/al-5810g-tk-1.jpg",
+        "/media/alerta/al-5810g-tk-2.jpg"
+      ]
+    },
+    {
+      "key": "rolex|116400",
+      "brand": "Rolex",
+      "ref": "116400",
+      "label": "Rolex ROLMIL038 – Milgauss 116400GV SS/SS Black",
+      "factories": [
+        "GSF",
+        "VSF"
+      ],
+      "stores": 3,
+      "reasons": [
+        "lojas"
+      ],
+      "genuine": null,
+      "radarIds": [],
+      "firstSeen": "2026-11-02",
+      "lastSignal": "2026-12-21",
+      "status": "observacao",
+      "catalogRank": null,
+      "photos": [
+        "/media/alerta/al-116400-tk-3.jpg",
+        "/media/alerta/al-116400-tk-4.jpg"
       ]
     },
     {
@@ -412,6 +556,7 @@
       "label": "Rolex ROYP040C – Oyster Pert 36mm 904 126000 SS/SS T-Blu",
       "factories": [
         "Clean",
+        "QF",
         "VSF"
       ],
       "stores": 3,
@@ -569,6 +714,29 @@
       ]
     },
     {
+      "key": "richardmille|rm7201",
+      "brand": "Richard Mille",
+      "ref": "RM72-01",
+      "label": "Richard Mille RM72-01 RG RMS Black Skeleton Dial",
+      "factories": [
+        "RMS Studio"
+      ],
+      "stores": 2,
+      "reasons": [
+        "lojas",
+        "radar"
+      ],
+      "genuine": null,
+      "radarIds": [
+        "2026-12-18-rms-rm72-01"
+      ],
+      "firstSeen": "2026-12-15",
+      "lastSignal": "2026-12-21",
+      "status": "observacao",
+      "catalogRank": null,
+      "photos": []
+    },
+    {
       "key": "patekphilippe|5327",
       "brand": "Patek Philippe",
       "ref": "5327",
@@ -623,32 +791,6 @@
       "photos": []
     },
     {
-      "key": "patekphilippe|5810g",
-      "brand": "Patek Philippe",
-      "ref": "5810G",
-      "label": "Patek Philippe Nautilus 5810G-001 (50 anos, mostrador azul texturizado)",
-      "factories": [
-        "PPF"
-      ],
-      "stores": 1,
-      "reasons": [
-        "radar"
-      ],
-      "genuine": null,
-      "radarIds": [
-        "2026-10-02-ppf-5810g-001",
-        "2026-10-02-ppf-5810g"
-      ],
-      "firstSeen": "2026-10-12",
-      "lastSignal": "2026-12-07",
-      "status": "observacao",
-      "catalogRank": null,
-      "photos": [
-        "/media/alerta/al-5810g-tk-1.jpg",
-        "/media/alerta/al-5810g-tk-2.jpg"
-      ]
-    },
-    {
       "key": "rolex|116503",
       "brand": "Rolex",
       "ref": "116503",
@@ -667,7 +809,9 @@
       "status": "observacao",
       "catalogRank": null,
       "photos": [
-        "/media/alerta/al-116503-tk-3.jpg"
+        "/media/alerta/al-116503-tk-3.jpg",
+        "/media/alerta/al-116503-tk-4.jpg",
+        "/media/alerta/al-116503-tk-5.jpg"
       ]
     },
     {
@@ -687,29 +831,6 @@
       "status": "observacao",
       "catalogRank": null,
       "photos": []
-    },
-    {
-      "key": "rolex|116400",
-      "brand": "Rolex",
-      "ref": "116400",
-      "label": "Rolex ROLMIL038 – Milgauss 116400GV SS/SS Black",
-      "factories": [
-        "GSF",
-        "VSF"
-      ],
-      "stores": 2,
-      "reasons": [
-        "lojas"
-      ],
-      "genuine": null,
-      "radarIds": [],
-      "firstSeen": "2026-11-02",
-      "lastSignal": "2026-11-30",
-      "status": "observacao",
-      "catalogRank": null,
-      "photos": [
-        "/media/alerta/al-116400-tk-3.jpg"
-      ]
     },
     {
       "key": "rolex|278273",
@@ -847,6 +968,103 @@
       "radarIds": [],
       "firstSeen": "2026-10-12",
       "lastSignal": "2026-10-26",
+      "status": "observacao",
+      "catalogRank": null,
+      "photos": []
+    },
+    {
+      "key": "audemarspiguet|15210",
+      "brand": "Audemars Piguet",
+      "ref": "15210",
+      "label": "Audemars Piguet Code 11.59 15210",
+      "factories": [
+        "APKF"
+      ],
+      "stores": 0,
+      "reasons": [
+        "radar"
+      ],
+      "genuine": null,
+      "radarIds": [
+        "2026-10-10-apkf-code1159-15210"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSignal": "2026-12-21",
+      "status": "observacao",
+      "catalogRank": null,
+      "photos": [
+        "/media/alerta/al-15210-py-1.jpg",
+        "/media/alerta/al-15210-py-2.jpg"
+      ]
+    },
+    {
+      "key": "audemarspiguet|15605",
+      "brand": "Audemars Piguet",
+      "ref": "15605",
+      "label": "Audemars Piguet Royal Oak 15605 / 15600Ti / 15600CE",
+      "factories": [
+        "Desconhecida"
+      ],
+      "stores": 0,
+      "reasons": [
+        "radar"
+      ],
+      "genuine": null,
+      "radarIds": [
+        "2026-10-09-desconhecida-ap-15605-15600ti-15600ce"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSignal": "2026-12-21",
+      "status": "observacao",
+      "catalogRank": null,
+      "photos": [
+        "/media/alerta/al-15605-py-1.webp",
+        "/media/alerta/al-15605-py-2.webp"
+      ]
+    },
+    {
+      "key": "patekphilippe|57401g",
+      "brand": "Patek Philippe",
+      "ref": "5740/1G",
+      "label": "Patek Philippe Nautilus 5740/1G (e 5726 / 5327)",
+      "factories": [
+        "PPS Studio"
+      ],
+      "stores": 0,
+      "reasons": [
+        "radar"
+      ],
+      "genuine": null,
+      "radarIds": [
+        "2026-12-19-pps-studio-nautilus-5740"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSignal": "2026-12-21",
+      "status": "observacao",
+      "catalogRank": null,
+      "photos": [
+        "/media/alerta/al-5740-1g-ul-1.webp",
+        "/media/alerta/al-5740-1g-ul-2.webp"
+      ]
+    },
+    {
+      "key": "vacheronconstantin|4600v",
+      "brand": "Vacheron Constantin",
+      "ref": "4600V",
+      "label": "Vacheron Constantin Overseas 4600V",
+      "factories": [
+        "CCF (CC Factory)"
+      ],
+      "stores": 0,
+      "reasons": [
+        "radar"
+      ],
+      "genuine": null,
+      "radarIds": [
+        "2026-10-09-ccf-vc-4600v"
+      ],
+      "firstSeen": "2026-12-21",
+      "lastSignal": "2026-12-21",
       "status": "observacao",
       "catalogRank": null,
       "photos": []

@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-15",
-  "storesRead": 9,
+  "updatedAt": "2026-12-21",
+  "storesRead": 8,
   "items": [
     {
       "key": "rolex|126610ln",
@@ -10,7 +10,7 @@
       "factories": [
         "VSF"
       ],
-      "stores": 8,
+      "stores": 7,
       "catalogRanks": [
         1
       ]
@@ -25,7 +25,7 @@
         "RICH",
         "VSF"
       ],
-      "stores": 6,
+      "stores": 5,
       "catalogRanks": [
         101,
         138,
@@ -42,9 +42,23 @@
         "VSF",
         "ZZF"
       ],
-      "stores": 6,
+      "stores": 4,
       "catalogRanks": [
         20
+      ]
+    },
+    {
+      "key": "rolex|116610lv",
+      "brand": "Rolex",
+      "ref": "116610LV",
+      "label": "Rolex Submariner Date 116610LV “Hulk”",
+      "factories": [
+        "VSF",
+        "ZZF"
+      ],
+      "stores": 3,
+      "catalogRanks": [
+        25
       ]
     },
     {
@@ -56,7 +70,7 @@
         "Clean",
         "VSF"
       ],
-      "stores": 4,
+      "stores": 3,
       "catalogRanks": [
         8
       ]
@@ -70,24 +84,9 @@
         "RICH",
         "VSF"
       ],
-      "stores": 4,
+      "stores": 3,
       "catalogRanks": [
         7
-      ]
-    },
-    {
-      "key": "rolex|116610lv",
-      "brand": "Rolex",
-      "ref": "116610LV",
-      "label": "Rolex Submariner Date 116610LV “Hulk”",
-      "factories": [
-        "Clean",
-        "VSF",
-        "ZZF"
-      ],
-      "stores": 4,
-      "catalogRanks": [
-        25
       ]
     },
     {
@@ -96,71 +95,11 @@
       "ref": "126710GRNR",
       "label": "Rolex Bruce Wayne GMT Master II 126710GRNR Oyster",
       "factories": [
-        "Clean",
         "VSF"
       ],
-      "stores": 4,
+      "stores": 3,
       "catalogRanks": [
         10
-      ]
-    },
-    {
-      "key": "rolex|126610lv",
-      "brand": "Rolex",
-      "ref": "126610LV",
-      "label": "Rolex Submariner 41mm 126610LV Kermit V1s Effect",
-      "factories": [
-        "VSF"
-      ],
-      "stores": 4,
-      "catalogRanks": [
-        2
-      ]
-    },
-    {
-      "key": "audemarspiguet|15500",
-      "brand": "Audemars Piguet",
-      "ref": "15500",
-      "label": "Audemars Piguet Royal Oak 15500 White Dial",
-      "factories": [
-        "APSF",
-        "VSF",
-        "ZF"
-      ],
-      "stores": 4,
-      "catalogRanks": [
-        15,
-        26,
-        110
-      ]
-    },
-    {
-      "key": "rolex|126710blro",
-      "brand": "Rolex",
-      "ref": "126710BLRO",
-      "label": "Rolex GMT-Master II 126710BLRO",
-      "factories": [
-        "Clean",
-        "VSF"
-      ],
-      "stores": 3,
-      "catalogRanks": [
-        19
-      ]
-    },
-    {
-      "key": "rolex|126500",
-      "brand": "Rolex",
-      "ref": "126500",
-      "label": "Rolex Daytona 126500 White Dial",
-      "factories": [
-        "Clean",
-        "VSF"
-      ],
-      "stores": 3,
-      "catalogRanks": [
-        3,
-        111
       ]
     },
     {
@@ -176,18 +115,19 @@
       "catalogRanks": []
     },
     {
-      "key": "rolex|116500",
-      "brand": "Rolex",
-      "ref": "116500",
-      "label": "Rolex Daytona 116500 White Dial",
+      "key": "audemarspiguet|15500",
+      "brand": "Audemars Piguet",
+      "ref": "15500",
+      "label": "Audemars Piguet Royal Oak 15500 White Dial",
       "factories": [
-        "BTF",
-        "Clean",
+        "APSF",
         "VSF"
       ],
       "stores": 3,
       "catalogRanks": [
-        11
+        15,
+        26,
+        110
       ]
     },
     {
@@ -218,6 +158,19 @@
       ]
     },
     {
+      "key": "rolex|126610lv",
+      "brand": "Rolex",
+      "ref": "126610LV",
+      "label": "Rolex Submariner 41mm 126610LV Kermit V1s Effect",
+      "factories": [
+        "VSF"
+      ],
+      "stores": 3,
+      "catalogRanks": [
+        2
+      ]
+    },
+    {
       "key": "patekphilippe|5167a",
       "brand": "Patek Philippe",
       "ref": "5167A",
@@ -229,20 +182,6 @@
       "catalogRanks": [
         24,
         102
-      ]
-    },
-    {
-      "key": "rolex|126519",
-      "brand": "Rolex",
-      "ref": "126519",
-      "label": "Rolex Daytona 126519 Gray Dial",
-      "factories": [
-        "Clean",
-        "VSF"
-      ],
-      "stores": 3,
-      "catalogRanks": [
-        137
       ]
     },
     {
@@ -259,17 +198,16 @@
       ]
     },
     {
-      "key": "rolex|226627",
+      "key": "rolex|126710blro",
       "brand": "Rolex",
-      "ref": "226627",
-      "label": "Rolex Yacht-Master 226627 Titanium Black Dial",
+      "ref": "126710BLRO",
+      "label": "Rolex GMT-Master II 126710BLRO",
       "factories": [
-        "Clean",
         "VSF"
       ],
-      "stores": 3,
+      "stores": 2,
       "catalogRanks": [
-        47
+        19
       ]
     },
     {
@@ -284,6 +222,58 @@
       "catalogRanks": [
         98
       ]
+    },
+    {
+      "key": "rolex|126500ln",
+      "brand": "Rolex",
+      "ref": "126500LN",
+      "label": "Rolex Panda Daytona 126500LN : 40mm White Dial & Ceramic Bezel",
+      "factories": [
+        "VSF"
+      ],
+      "stores": 2,
+      "catalogRanks": [
+        3,
+        111
+      ]
+    },
+    {
+      "key": "rolex|126500",
+      "brand": "Rolex",
+      "ref": "126500",
+      "label": "Rolex Daytona 126500 White Dial",
+      "factories": [
+        "VSF"
+      ],
+      "stores": 2,
+      "catalogRanks": [
+        3,
+        111
+      ]
+    },
+    {
+      "key": "rolex|116500",
+      "brand": "Rolex",
+      "ref": "116500",
+      "label": "Rolex Daytona 116500 White Dial",
+      "factories": [
+        "BTF",
+        "Clean",
+        "VSF"
+      ],
+      "stores": 2,
+      "catalogRanks": [
+        11
+      ]
+    },
+    {
+      "key": "rolex|126660",
+      "brand": "Rolex",
+      "ref": "126660",
+      "label": "Rolex Deepsea Sea Dweller Gradient Blue Dial 126660",
+      "factories": [],
+      "stores": 2,
+      "catalogRanks": []
     }
   ]
 }
