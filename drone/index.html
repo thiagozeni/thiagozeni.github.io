@@ -7,7 +7,13 @@
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#0b0c0e">
 <title>Casa FPV</title>
-<link rel="icon" href="data:,">
+<link rel="icon" href="icone-192.png">
+<link rel="apple-touch-icon" href="icone-180.png">
+<link rel="manifest" href="app.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Casa FPV">
 <style>
 html, body { margin: 0; height: 100%; overflow: hidden; background: #0b0c0e; overscroll-behavior: none; }
 /* as margens do aparelho (entalhe) não chegam ao iframe: ficam aqui */
@@ -24,6 +30,23 @@ const game = document.getElementById('game');
 const focar = () => { game.blur(); game.contentWindow.focus(); };
 game.addEventListener('load', focar);
 window.addEventListener('focus', focar);
+
+// O toque acontece dentro do iframe; quem entra em tela cheia é esta página, para continuar assim
+// quando a tela de senha dá lugar ao game.
+const ORIGEM = 'https://casa-fpv.vercel.app';
+const app = navigator.standalone === true || matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches;
+async function telaCheia() {
+  if (document.fullscreenElement || app) return true;
+  try { await document.documentElement.requestFullscreen({ navigationUI: 'hide' }); } catch { return false; }
+  try { await screen.orientation.lock('landscape'); } catch { /* nem todo aparelho deixa travar deitado */ }
+  return true;
+}
+window.addEventListener('message', async (e) => {
+  if (e.origin !== ORIGEM || e.source !== game.contentWindow) return;
+  if (e.data !== 'tela-cheia' && e.data !== 'estado') return;
+  const cheia = e.data === 'tela-cheia' ? await telaCheia() : !!document.fullscreenElement;
+  e.source.postMessage({ resposta: e.data, cheia, app }, ORIGEM);
+});
 </script>
 </body>
 </html>
