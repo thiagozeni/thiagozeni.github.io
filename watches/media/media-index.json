@@ -73508,80 +73508,6 @@
     "collectedAt": "2026-12-07T22:51:11.580Z"
   },
   {
-    "id": "hunt-seamaster-planet-ocean-600m-1",
-    "model": "Seamaster Planet Ocean 600M",
-    "brand": "Omega",
-    "factory": "VSF",
-    "type": "imagem",
-    "status": "validado",
-    "title": "Omega Seamaster Planet Ocean 600M — holloshoe.com",
-    "source": "holloshoe.com",
-    "sourceDomain": "holloshoe.com",
-    "image": "https://holloshoe.com/cdn/shop/files/Omega-Seamaster-Planet-Ocea-600M_1.jpg?v=1772720162&width=1946",
-    "localImage": "/media/img/hunt-seamaster-planet-ocean-600m-1.jpg",
-    "confidence": 70,
-    "matchReasons": [
-      "marca:Omega",
-      "fabrica:VSF",
-      "caca-agentica",
-      "Page title: 'Omega Seamaster Planet Ocean 600M Ref. 215.30.44.21.01.002 – Steel, Black Dial & Orange Accents'. Page calls it a '1:1 Super Clone' and 'not an authentic Omega', with a claimed calibre 8900. Fetch returned image/jpeg (119KB). Factory not named; content and watermark not visually checked."
-    ],
-    "factoryVerified": false,
-    "tags": [
-      "hunt",
-      "clean"
-    ],
-    "collectedAt": "2026-12-15T06:31:25.937Z",
-    "mediaType": "image",
-    "entity": {
-      "kind": "model",
-      "key": "Seamaster Planet Ocean 600M"
-    },
-    "quality": {
-      "width": null,
-      "height": null,
-      "hasWatermark": false,
-      "sourceTier": 2
-    }
-  },
-  {
-    "id": "hunt-seamaster-planet-ocean-600m-2",
-    "model": "Seamaster Planet Ocean 600M",
-    "brand": "Omega",
-    "factory": "VSF",
-    "type": "imagem",
-    "status": "validado",
-    "title": "Omega Seamaster Planet Ocean 600M — holloshoe.com",
-    "source": "holloshoe.com",
-    "sourceDomain": "holloshoe.com",
-    "image": "https://holloshoe.com/cdn/shop/files/Omega-Seamaster-Planet-Ocea-600M_2.jpg?v=1772720162&width=1946",
-    "localImage": "/media/img/hunt-seamaster-planet-ocean-600m-2.jpg",
-    "confidence": 70,
-    "matchReasons": [
-      "marca:Omega",
-      "fabrica:VSF",
-      "caca-agentica",
-      "Same product gallery (215.30.44.21.01.002 black dial/orange). Fetch returned image/jpeg (87KB). Content and watermark not visually checked."
-    ],
-    "factoryVerified": false,
-    "tags": [
-      "hunt",
-      "clean"
-    ],
-    "collectedAt": "2026-12-15T06:31:25.963Z",
-    "mediaType": "image",
-    "entity": {
-      "kind": "model",
-      "key": "Seamaster Planet Ocean 600M"
-    },
-    "quality": {
-      "width": null,
-      "height": null,
-      "hasWatermark": false,
-      "sourceTier": 2
-    }
-  },
-  {
     "id": "hunt-seamaster-planet-ocean-600m-3",
     "model": "Seamaster Planet Ocean 600M",
     "brand": "Omega",
@@ -74217,5 +74143,154 @@
       "tk"
     ],
     "collectedAt": "2026-12-21T18:54:57.249Z"
+  },
+  {
+    "id": "hunt-seamaster-planet-ocean-600m-1",
+    "model": "Seamaster Planet Ocean 600M",
+    "brand": "Omega",
+    "factory": "VSF",
+    "type": "imagem",
+    "status": "validado",
+    "title": "Omega Seamaster Planet Ocean 600M — realcleanfactory.com",
+    "source": "realcleanfactory.com",
+    "sourceDomain": "realcleanfactory.com",
+    "image": "https://realcleanfactory.com/wp-content/uploads/2024/09/1727410592454.jpg",
+    "localImage": "/media/img/hunt-seamaster-planet-ocean-600m-1.jpg",
+    "confidence": 85,
+    "matchReasons": [
+      "marca:Omega",
+      "fabrica:VSF",
+      "caca-agentica",
+      "Page title: 'VS Factory Omega Seamaster Planet Ocean 600M Co-Axial Master Chronometer 43.5mm 215.30.44.21.01.002 Super Clone 8900'. Black ceramic dial, black ceramic bezel, orange 15-min scale. Main gallery image; fetch confirmed image/jpeg (165.7KB). Contents not visually checked."
+    ],
+    "factoryVerified": true,
+    "tags": [
+      "hunt",
+      "clean"
+    ],
+    "collectedAt": "2026-12-28T20:02:00.687Z",
+    "mediaType": "image",
+    "entity": {
+      "kind": "model",
+      "key": "Seamaster Planet Ocean 600M"
+    },
+    "quality": {
+      "width": null,
+      "height": null,
+      "hasWatermark": false,
+      "sourceTier": 1
+    }
+  },
+  {
+    "id": "hunt-seamaster-planet-ocean-600m-2",
+    "model": "Seamaster Planet Ocean 600M",
+    "brand": "Omega",
+    "factory": "VSF",
+    "type": "imagem",
+    "status": "validado",
+    "title": "Omega Seamaster Planet Ocean 600M — realcleanfactory.com",
+    "source": "realcleanfactory.com",
+    "sourceDomain": "realcleanfactory.com",
+    "image": "https://realcleanfactory.com/wp-content/uploads/2024/09/1727409438677.jpg",
+    "localImage": "/media/img/hunt-seamaster-planet-ocean-600m-2.jpg",
+    "confidence": 85,
+    "matchReasons": [
+      "marca:Omega",
+      "fabrica:VSF",
+      "caca-agentica",
+      "Second gallery image from the same VSF 215.30.44.21.01.002 page; fetch confirmed image/jpeg (290.7KB). Contents not visually checked."
+    ],
+    "factoryVerified": true,
+    "tags": [
+      "hunt",
+      "clean"
+    ],
+    "collectedAt": "2026-12-28T20:02:01.384Z",
+    "mediaType": "image",
+    "entity": {
+      "kind": "model",
+      "key": "Seamaster Planet Ocean 600M"
+    },
+    "quality": {
+      "width": null,
+      "height": null,
+      "hasWatermark": false,
+      "sourceTier": 1
+    }
+  },
+  {
+    "id": "st-48-ul-189908-1",
+    "model": "Datejust 41 Rhodium",
+    "brand": "Rolex",
+    "factory": "VSF",
+    "type": "imagem",
+    "status": "validado",
+    "title": "Rolex Datejust 126334 “Grey Dial” Super Clone 1:1",
+    "source": "unitedluxury.net",
+    "sourceDomain": "unitedluxury.net",
+    "image": "https://www.unitedluxury.net/wp-content/uploads/2026/12/Yeni-Proje-2026-12-27T131303.347.webp",
+    "localImage": "/media/img/st-48-ul-189908-1.webp",
+    "mediaType": "image",
+    "confidence": 80,
+    "matchReasons": [
+      "referencia:126334",
+      "loja-api:titulo"
+    ],
+    "factoryVerified": false,
+    "tags": [
+      "loja-api",
+      "ul"
+    ],
+    "collectedAt": "2026-12-28T20:03:10.837Z"
+  },
+  {
+    "id": "st-48-ul-189908-2",
+    "model": "Datejust 41 Rhodium",
+    "brand": "Rolex",
+    "factory": "VSF",
+    "type": "imagem",
+    "status": "validado",
+    "title": "Rolex Datejust 126334 “Grey Dial” Super Clone 1:1",
+    "source": "unitedluxury.net",
+    "sourceDomain": "unitedluxury.net",
+    "image": "https://www.unitedluxury.net/wp-content/uploads/2026/12/Yeni-Proje-2026-12-27T131321.017.webp",
+    "localImage": "/media/img/st-48-ul-189908-2.webp",
+    "mediaType": "image",
+    "confidence": 80,
+    "matchReasons": [
+      "referencia:126334",
+      "loja-api:titulo"
+    ],
+    "factoryVerified": false,
+    "tags": [
+      "loja-api",
+      "ul"
+    ],
+    "collectedAt": "2026-12-28T20:03:10.879Z"
+  },
+  {
+    "id": "st-48-ul-189908-3",
+    "model": "Datejust 41 Rhodium",
+    "brand": "Rolex",
+    "factory": "VSF",
+    "type": "imagem",
+    "status": "validado",
+    "title": "Rolex Datejust 126334 “Grey Dial” Super Clone 1:1",
+    "source": "unitedluxury.net",
+    "sourceDomain": "unitedluxury.net",
+    "image": "https://www.unitedluxury.net/wp-content/uploads/2026/12/Yeni-Proje-2026-12-27T131344.798.webp",
+    "localImage": "/media/img/st-48-ul-189908-3.webp",
+    "mediaType": "image",
+    "confidence": 80,
+    "matchReasons": [
+      "referencia:126334",
+      "loja-api:titulo"
+    ],
+    "factoryVerified": false,
+    "tags": [
+      "loja-api",
+      "ul"
+    ],
+    "collectedAt": "2026-12-28T20:03:10.918Z"
   }
 ]

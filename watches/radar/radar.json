@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-28",
   "items": [
     {
-      "id": "2026-12-19-iwf-iwc-top-gun-ceramic",
-      "date": "2026-12-19",
+      "id": "2026-12-26-iwf-pilot-chrono-41-ceramica",
+      "date": "2026-12-26",
       "kind": "lancamento",
       "tone": "neutro",
       "brand": "IWC",
-      "model": "Pilot's Watch Chronograph TOP GUN Ceramic (preto/branco/azul)",
+      "model": "Pilot's Watch Chronograph 41 (cerâmica: IW389410 / IW389411 / IW389404)",
       "factory": "IWF",
-      "title": "IWF lança IWC TOP GUN de cerâmica em três cores",
-      "summary": "A IW Factory anunciou o TOP GUN de cerâmica em preto, branco e azul com o cronógrafo integrado 69380 (o Pilot Chrono com pulseira de borracha usa o 69385). O primeiro dono a se manifestar reclamou do tom muito forte do antirreflexo do cristal e vai trocá-lo por um cristal 2xAR incolor.",
+      "title": "IWF lança linha de Pilot Chrono 41 em cerâmica com clone DD69385",
+      "summary": "A IWF lançou Pilot Chrono 41 em cerâmica (Le Petit Prince branco, George Russell preto e Top Gun Oceana azul) com o clone DD69385 da arquitetura IWC 69380. No QC de um membro, a data troca às 23:45 e o dia às 00:25, mas ele estranhou o tom azulado do cristal.",
       "catalogRank": null,
       "status": "observacao",
       "sources": [
@@ -19,7 +19,190 @@
           "title": "IWF Releasing IWC Pilot Chronos",
           "site": "forum.replica-watch.info",
           "type": "forum",
+          "bias": "neutral"
+        },
+        {
+          "url": "https://forum.replica-watch.info/threads/review-iwf-factory-iwc-pilots-watch-chronograph-41-le-petit-prince-ref-iw389410.11060925/",
+          "title": "Review: IWF Factory IWC Pilot's Watch Chronograph 41 \"Le Petit Prince\" (Ref. IW389410)",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
           "bias": "enthusiast"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-iwf-iw389404",
+      "date": "2026-12-26",
+      "kind": "comparativo",
+      "tone": "neutro",
+      "brand": "IWC",
+      "model": "Pilot's Watch Chronograph 41 Top Gun Oceana IW389404",
+      "factory": "IWF",
+      "title": "Review IWF Top Gun Oceana: cerâmica azul sólida, pulseira dura e sem EasX-CHANGE",
+      "summary": "A cerâmica e o mostrador azul fosco são consistentes, e o cristal tem AR dos dois lados. A pulseira de borracha com inserto tipo jeans vem dura e sem troca rápida EasX-CHANGE, e a fivela é brilhante demais para a cerâmica fosca.",
+      "catalogRank": null,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/review-iwf-factory-iwc-pilots-watch-chronograph-41-top-gun-oceana-ref-iw389404.11061030/",
+          "title": "Review: IWF Factory IWC Pilot's Watch Chronograph 41 TOP GUN \"Oceana\" (Ref. IW389404)",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "enthusiast"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-asf-116610lv",
+      "date": "2026-12-26",
+      "kind": "lancamento",
+      "tone": "neutro",
+      "brand": "Rolex",
+      "model": "Submariner 116610LV (Hulk)",
+      "factory": "ASF",
+      "title": "ASF lança Submariner 116610LV em aço 904L; QCs mostram falhas",
+      "summary": "A cor do mostrador, o sunburst, a luneta e o cristal agradaram. Um membro diz que o 'm' do mostrador está errado, e outro viu rebarbas nos ponteiros e o índice das 12 girado no QC, e pediu um segundo QC. Outro membro apontou inconsistências nas fotos promocionais que comparam com VSF/ARF/genuíno: seriais trocados e uma VSF antiga e usada.",
+      "catalogRank": 25,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/asf-releasing-116610-submariners-with-904l-steel.11059474/",
+          "title": "ASF Releasing 116610 Submariners (With 904L Steel)",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-ghf-jlc-master-control-perpetual",
+      "date": "2026-12-26",
+      "kind": "defeito",
+      "tone": "negativo",
+      "brand": "Jaeger-LeCoultre",
+      "model": "Master Control Chronometre Perpetual Calendar",
+      "factory": "GHF",
+      "title": "GH Factory JLC Master Control: bracelete com sensação de barato e regressão no lote novo",
+      "summary": "Vários membros elogiam o mostrador e a caixa, mas dizem que o bracelete parece barato, inclusive na versão em ouro rosé. Um dono diz que os braceletes do primeiro lote, sem pinos passantes, eram mais premium que os atuais.",
+      "catalogRank": null,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/gh-factory-jlc-master-master-control-chronometre-perpetual-calendar.11054896/",
+          "title": "GH Factory JLC Master Master Control Chronometre Perpetual Calendar",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-vsf-pam1678-bronzo",
+      "date": "2026-12-26",
+      "kind": "lancamento",
+      "tone": "neutro",
+      "brand": "Panerai",
+      "model": "PAM1678 Bronzo",
+      "factory": "VSF",
+      "title": "VSF teria lançado o Panerai Bronzo PAM1678; Panerai de 40mm segue sem clone",
+      "summary": "Um membro diz que a VSF lançou há pouco o Bronze 1678. Na mesma thread, membros dizem que quase não há Panerai de 40mm (nenhum Carbotech 40mm). Um boato não confirmado de que a VSF estaria saindo da Panerai também foi citado.",
+      "catalogRank": null,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/panerai-1526.11061068/",
+          "title": "Panerai 1526",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-indefinida-submariner-lume-solto",
+      "date": "2026-12-26",
+      "kind": "defeito",
+      "tone": "negativo",
+      "brand": "Rolex",
+      "model": "Submariner",
+      "factory": "Indefinida",
+      "title": "Submariner rep: lume do índice das 6 se soltou e grudou no cristal",
+      "summary": "A pastilha de lume do índice das 6, que é aplicada como um adesivo, se soltou e ficou presa sob o cristal, com risco de travar os ponteiros ou cair no movimento. Foi sugerido colar de volta ou fazer um re-lume completo, porque outras pastilhas podem cair também.",
+      "catalogRank": null,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/lost-my-lume.11061061/",
+          "title": "Lost my Lume!!",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-iwf-iw389411-roda-de-data",
+      "date": "2026-12-25",
+      "kind": "defeito",
+      "tone": "negativo",
+      "brand": "IWC",
+      "model": "Pilot's Watch Chronograph 41 George Russell IW389411",
+      "factory": "IWF",
+      "title": "IWF Pilot Chrono 41: roda de data deslocada nas 3 peças revisadas",
+      "summary": "Um membro notou que as 3 peças IWF revisadas parecem ter a roda de data levemente deslocada para a direita, mostrando a parte sem acabamento. Outro viu diferença de cor na borda da janela de data. Os anéis dos submostradores também brilham demais sob luz direta, e APSF e ZF tratam isso melhor.",
+      "catalogRank": null,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/review-iwf-factory-iwc-pilots-watch-chronograph-41-george-russell-ref-iw389411.11060983/",
+          "title": "Review: IWF Factory IWC Pilot's Watch Chronograph 41 \"George Russell\" (Ref. IW389411)",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "enthusiast"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-iwf-iw389410",
+      "date": "2026-12-24",
+      "kind": "comparativo",
+      "tone": "neutro",
+      "brand": "IWC",
+      "model": "Pilot's Watch Chronograph 41 Le Petit Prince IW389410",
+      "factory": "IWF",
+      "title": "Review IWF Le Petit Prince: cerâmica limpa, mas falta lume nos numerais",
+      "summary": "A cerâmica branca é uniforme e o mostrador azul sunburst fica só um pouco mais claro que o genuíno. A falha principal é que o genuíno tem lume em todos os numerais e índices e a IWF não tem. O revisor ainda tem receio do DD69385 por causa da fama de 'bomba-relógio' dos lotes antigos. A fivela é de titânio, com acabamento e cor diferentes do genuíno, e a peça chegou com o fecho errado.",
+      "catalogRank": null,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/review-iwf-factory-iwc-pilots-watch-chronograph-41-le-petit-prince-ref-iw389410.11060925/",
+          "title": "Review: IWF Factory IWC Pilot's Watch Chronograph 41 \"Le Petit Prince\" (Ref. IW389410)",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "enthusiast"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-vsf-alegada-daytona-bracelete-errado",
+      "date": "2026-12-23",
+      "kind": "defeito",
+      "tone": "negativo",
+      "brand": "Rolex",
+      "model": "Daytona (caixa 116509)",
+      "factory": "VSF (alegada, provavelmente falsa)",
+      "title": "Daytona vendido como VSF por particular tinha bracelete errado e talvez nem seja VSF",
+      "summary": "Depois de trocar as barras de mola, o dono viu folga entre bracelete e caixa. Foi identificado um bracelete 78590 (para caixa '500') numa caixa '509', que usa o 78599, com SEL possivelmente errado e elos centrais ocos. A conclusão foi que a peça provavelmente não é VSF, e o dono admitiu que foi enganado.",
+      "catalogRank": 74,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/bracelet-repair-on-daytona.11060894/",
+          "title": "Bracelet Repair on Daytona",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "neutral"
         }
       ]
     },
@@ -317,6 +500,28 @@
       ]
     },
     {
+      "id": "2026-12-17-exf-santos-40-titanio",
+      "date": "2026-12-17",
+      "kind": "lancamento",
+      "tone": "neutro",
+      "brand": "Cartier",
+      "model": "Santos de Cartier 40mm Titânio",
+      "factory": "EXF",
+      "title": "EXF anuncia Santos 40mm em titânio de verdade e em aço 316L",
+      "summary": "Segundo o anúncio da fábrica, o Santos usa Miyota 9015 modificado para parecer o 1847 MC, ponteiros azulados a calor e QuickSwitch. Fotos de membro mostram a versão de titânio com 66 g e bracelete de parafusos sem SmartLink, o que confere com o genuíno de titânio. Ainda não há review independente com a peça em mãos.",
+      "catalogRank": null,
+      "status": "observacao",
+      "sources": [
+        {
+          "url": "https://forum.replica-watch.info/threads/exf-releases-titanium-santos-real-titanium.11060423/",
+          "title": "EXF Releases Titanium Santos (Real Titanium)",
+          "site": "forum.replica-watch.info",
+          "type": "forum",
+          "bias": "neutral"
+        }
+      ]
+    },
+    {
       "id": "2026-12-17-rich-datejust-41-v2",
       "date": "2026-12-17",
       "kind": "versao",
@@ -537,28 +742,6 @@
         {
           "url": "https://forum.replica-watch.info/threads/v7f-portofino-iw356502-arrived-dead-wont-start-after-winding.11060072/",
           "title": "V7F Portofino IW356502 arrived dead - won't start after winding",
-          "site": "forum.replica-watch.info",
-          "type": "forum",
-          "bias": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-12-ghf-jlc-master-control-perpetual",
-      "date": "2026-12-12",
-      "kind": "defeito",
-      "tone": "negativo",
-      "brand": "Jaeger-LeCoultre",
-      "model": "Master Control Chronometre Perpetual Calendar",
-      "factory": "GH",
-      "title": "GH JLC Master Control Perpétuo: ponteiro das horas trava e data muda às 18h",
-      "summary": "Menos de um dia após a entrega, o ponteiro das horas travou no 8 enquanto o dos minutos girava. Quando voltou a andar, a data passou a mudar às 18h em vez da meia-noite, sinal de roda das horas patinando.",
-      "catalogRank": null,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://forum.replica-watch.info/threads/gh-factory-jlc-master-master-control-chronometre-perpetual-calendar.11054896/",
-          "title": "GH Factory JLC Master Control Chronometre Perpetual Calendar",
           "site": "forum.replica-watch.info",
           "type": "forum",
           "bias": "neutral"
@@ -3456,658 +3639,6 @@
           "title": "Daytona 4130 Steele Bezel",
           "site": "reddit.com",
           "type": "reddit",
-          "bias": "enthusiast"
-        }
-      ]
-    },
-    {
-      "id": "2026-10-04-sf-aquanaut-5167-diw",
-      "date": "2026-10-04",
-      "kind": "lancamento",
-      "tone": "neutro",
-      "brand": "Patek Philippe",
-      "model": "Aquanaut 5167 DIW (carbono, várias cores)",
-      "factory": "Sonic Factory (SF)",
-      "title": "Sonic Factory leva o estilo customizado DIW em carbono ao Aquanaut 5167",
-      "summary": "A Sonic Factory lançou Aquanauts 5167 em carbono customizado em várias cores (laranja, areia, vermelho/branco, amarelo), ampliando para a Patek o estilo que já fazia com Rolex e RM. Não há dados de qualidade, e as reações foram na maioria de deboche ao estilo.",
-      "catalogRank": null,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://forum.replica-watch.info/threads/pp-aquanaut-5167-orange-diw-sonic-factory-sf.11054671/",
-          "title": "PP Aquanaut 5167 Orange DIW SONIC Factory SF",
-          "site": "forum.replica-watch.info",
-          "type": "forum",
-          "bias": "enthusiast"
-        }
-      ]
-    },
-    {
-      "id": "2026-10-04-8848f-tank-americaine-small",
-      "date": "2026-10-04",
-      "kind": "comparativo",
-      "tone": "positivo",
-      "brand": "Cartier",
-      "model": "Tank Américaine Small WSTA0043",
-      "factory": "8848F (K11F)",
-      "title": "8848F Tank Américaine Small passa em teste de 6 meses",
-      "summary": "Em uso por mais de 6 meses, o modelo se mostrou uma recriação fiel, com pequenos desvios: microtexto um pouco grosso, cor mais apagada, sunburst fraco e formato da coroa diferente. As pulseiras de fábrica são muito ruins, e a 8848F, também chamada K11F, segue competitiva com AF e BVF.",
-      "catalogRank": null,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://forum.replica-watch.info/threads/review-8848f-tank-americaine-small-wsta0043-and-af-tank-americaine-medium-wsta0017%F0%9F%90%88.11054644/",
-          "title": "Review: 8848F Tank Americaine Small WSTA0043 and AF Tank Americaine Medium WSTA0017",
-          "site": "forum.replica-watch.info",
-          "type": "forum",
-          "bias": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "2026-10-04-af-tank-americaine-medium",
-      "date": "2026-10-04",
-      "kind": "defeito",
-      "tone": "negativo",
-      "brand": "Cartier",
-      "model": "Tank Américaine Medium WSTA0017",
-      "factory": "AF",
-      "title": "AF Tank Américaine Medium reprova: mostrador curvo e ponteiro de quartzo",
-      "summary": "Na análise de longo prazo, o mostrador curvo e o ponteiro de segundos que salta como em quartzo denunciam a réplica, e o modelo fica abaixo do mínimo aceitável. Os QCs das versões Small e Large da AF não parecem ter esses problemas.",
-      "catalogRank": null,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://forum.replica-watch.info/threads/review-8848f-tank-americaine-small-wsta0043-and-af-tank-americaine-medium-wsta0017%F0%9F%90%88.11054644/",
-          "title": "Review: 8848F Tank Americaine Small WSTA0043 and AF Tank Americaine Medium WSTA0017",
-          "site": "forum.replica-watch.info",
-          "type": "forum",
-          "bias": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "2026-10-03-vsf-ap-15510-vs-zf-apsf",
-      "date": "2026-10-03",
-      "kind": "comparativo",
-      "tone": "positivo",
-      "brand": "Audemars Piguet",
-      "model": "Royal Oak 15510",
-      "factory": "VSF × ZF × APSF/OCTA",
-      "title": "VSF 15510 é apontado como o melhor mostrador tapisserie do mercado",
-      "summary": "Membros consideram a tapisserie da VSF superior à da ZF e da APSF/OCTA e dizem que o 15510 da VSF é hoje o número um. Por outro lado, ZF e APSF/OCTA têm movimento free sprung de verdade, e a ressalva é que o mostrador se vê sempre, o movimento não.",
-      "catalogRank": 140,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://forum.replica-watch.info/threads/questions-about-vsf-15500-15510-modding-and-options.11054564/",
-          "title": "Questions about VSF 15500/15510, modding and options",
-          "site": "forum.replica-watch.info",
-          "type": "forum",
-          "bias": "enthusiast"
-        }
-      ]
-    },
-    {
-      "id": "2026-10-03-qf-126502-enamel",
-      "date": "2026-10-03",
-      "kind": "comparativo",
-      "tone": "positivo",
-      "brand": "Rolex",
-      "model": "Daytona 126502 (esmalte branco, Rolesium)",
-      "factory": "QF",
-      "title": "QF 126502 esmalte: mostrador convincente e luneta com tom mais próximo do genuíno",
-      "summary": "Análise com o relógio em mãos: o mostrador da QF tem um branco brilhante e 'líquido' que imita o esmalte a um braço de distância. Na lupa falta a borda derretida do esmalte Grand Feu genuíno. O tom antracite da luneta QF está mais próximo do genuíno do que o da luneta aftermarket Li Chen.",
-      "catalogRank": 150,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://forum.replica-watch.info/threads/11054590/",
-          "title": "The Off-Catalogue Unicorn: 126502 White Enamel – QF In-Hand Impressions + Deep Dive",
-          "site": "forum.replica-watch.info",
-          "type": "forum",
-          "bias": "enthusiast"
-        }
-      ]
-    },
-    {
-      "id": "2026-10-03-vsf-126710blro-v3",
-      "date": "2026-10-03",
-      "kind": "versao",
-      "tone": "neutro",
-      "brand": "Rolex",
-      "model": "GMT-Master II 126710BLRO (Pepsi)",
-      "factory": "VSF",
-      "title": "Sinal de VSF GMT Pepsi V3 com calibre Dandong DD3285v2",
-      "summary": "Um anúncio no ar desde 21/09 mostra uma 'VSF V3' da Pepsi com DD3285v2, 'efeito free-sprung' e inserto de luneta melhorado. Seria a troca do calibre próprio VS por um Dandong. Nenhum membro confirmou ainda.",
-      "catalogRank": 19,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://forum.replica-watch.info/threads/11054591/",
-          "title": "New VSF GMT V3?",
-          "site": "forum.replica-watch.info",
-          "type": "forum",
-          "bias": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "2026-10-03-vsf-15510-tapisserie",
-      "date": "2026-10-03",
-      "kind": "comparativo",
-      "tone": "positivo",
-      "brand": "Audemars Piguet",
-      "model": "Royal Oak 15510",
-      "factory": "VSF",
-      "title": "Tapisserie da VSF 15510 passa a ser vista como a melhor; ZF/APSF ganham no movimento",
-      "summary": "Membros avaliam o mostrador tapisserie da VSF como superior ao da ZF e ao da APSF/OCTA, e um deles chama a VSF 15510 de 'número um'. Quem prefere as concorrentes cita o movimento free-sprung de verdade.",
-      "catalogRank": 140,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://forum.replica-watch.info/threads/11054564/",
-          "title": "Questions about VSF 15500/15510, modding and options",
-          "site": "forum.replica-watch.info",
-          "type": "forum",
-          "bias": "enthusiast"
-        }
-      ]
-    },
-    {
-      "id": "2026-10-03-zf-15300",
-      "date": "2026-10-03",
-      "kind": "lancamento",
-      "tone": "neutro",
-      "brand": "Audemars Piguet",
-      "model": "Royal Oak 15300 (39mm, azul e prata)",
-      "factory": "ZF",
-      "title": "ZF Royal Oak 15300 começa a chegar às mãos dos compradores",
-      "summary": "Saíram os primeiros QCs e relatos em mãos do 15300 de 39 mm da ZF, nos mostradores azul e branco, aprovados sem defeitos. O acabamento da caixa, porém, foi descrito como 'ímã de riscos', que logo vai pedir polimento.",
-      "catalogRank": null,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://forum.replica-watch.info/threads/11052725/",
-          "title": "ZF launches 15300",
-          "site": "forum.replica-watch.info",
-          "type": "forum",
-          "bias": "enthusiast"
-        }
-      ]
-    },
-    {
-      "id": "2026-10-03-a7f-v7f-ingenieur-aqua",
-      "date": "2026-10-03",
-      "kind": "comparativo",
-      "tone": "positivo",
-      "brand": "IWC",
-      "model": "Ingenieur Automatic 40 (Aqua)",
-      "factory": "A7F × V7F",
-      "title": "Ingenieur Aqua da A7F é quase idêntico ao da V7F de antes do raid e passa em teste de 6 bar",
-      "summary": "Um dono comparou o V7F de antes do raid com o A7F novo e não achou diferença clara, nem na gravação da pulseira, só talvez um leve tom de cor. Outro relato mostra o A7 Ingenieur aprovado em teste de pressão de 6 bar.",
-      "catalogRank": null,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://www.reddit.com/r/RepTime/comments/1ww9a5l/v7f_vs_a7f_aqua_ingenieur_comparison/",
-          "title": "V7F vs A7F Aqua Ingenieur comparison",
-          "site": "reddit.com",
-          "type": "reddit",
-          "bias": "enthusiast"
-        },
-        {
-          "url": "https://www.reddit.com/r/RepTime/comments/1wyn886/a7v7_ingenieur_passed_6_bar_pressure_test/",
-          "title": "A7/V7 Ingenieur Passed 6 Bar Pressure Test",
-          "site": "reddit.com",
-          "type": "reddit",
-          "bias": "enthusiast"
-        }
-      ]
-    },
-    {
-      "id": "2026-10-02-ppf-5810g-001",
-      "date": "2026-10-02",
-      "kind": "lancamento",
-      "tone": "neutro",
-      "brand": "Patek Philippe",
-      "model": "Nautilus 5810G-001 50th Anniversary (azul texturizado)",
-      "factory": "PPF",
-      "title": "PPF lança o Nautilus 5810G de 50 anos com micro-rotor clone 240",
-      "summary": "A PPF lançou o 5810G-001 com mostrador azul texturizado, em pulseira de compósito azul ou bracelete de aço, com o movimento micro-rotor clone do cal. 240. Por enquanto há só fotos, sem hands-on.",
-      "catalogRank": null,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://forum.replica-watch.info/threads/new-release-nautilus-5810g-001-50th-anniversary-ppf-1-1-blue-textured-dial.11054503/",
-          "title": "New Release - Nautilus 5810G-001 50th Anniversary PPF 1:1 Blue Textured Dial",
-          "site": "forum.replica-watch.info",
-          "type": "forum",
-          "bias": "enthusiast"
-        }
-      ]
-    },
-    {
-      "id": "2026-10-02-bbf-5711-330-hacking",
-      "date": "2026-10-02",
-      "kind": "versao",
-      "tone": "positivo",
-      "brand": "Patek Philippe",
-      "model": "Nautilus 5711/1A (Azul)",
-      "factory": "BBF",
-      "title": "BBF coloca o clone 330 com parada de segundos no 5711 e iguala a DDF; 3K vem a seguir",
-      "summary": "A BBF passou a usar no Nautilus 5711 o clone 330 com parada de segundos (hacking), recurso que a DDF já tinha, e a 3K deve lançar o mesmo em breve. No comparativo, a DDF tem mostrador azul mais claro e com degradê mais natural e gravações do movimento mais fundas e limpas; a BBF tem azul mais escuro e gravações rasas.",
-      "catalogRank": null,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://www.wristwatchspot.com/2026/10/02/nautilus-5711-bbf-vs-ddf/",
-          "title": "Nautilus 5711 BBF vs DDF",
-          "site": "wristwatchspot.com",
-          "type": "blog",
-          "bias": "enthusiast"
-        }
-      ]
-    },
-    {
-      "id": "2026-10-02-ddf-bbf-5711",
-      "date": "2026-10-02",
-      "kind": "comparativo",
-      "tone": "positivo",
-      "brand": "Patek Philippe",
-      "model": "Nautilus 5711/1A (azul)",
-      "factory": "DDF / BBF",
-      "title": "Nautilus 5711: BBF adota o clone 330 com stop-seconds; DDF leva no detalhe",
-      "summary": "Depois da DDF, a BBF também passou a usar o clone 330 com parada de segundos, e a 3K deve seguir. No comparativo, a DDF tem azul mais claro com degradê mais natural e gravações do movimento mais fundas e limpas, mas impressão de mostrador mais grossa que a da BBF.",
-      "catalogRank": null,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://www.wristwatchspot.com/2026/10/02/nautilus-5711-bbf-vs-ddf/",
-          "title": "Nautilus 5711 BBF vs DDF",
-          "site": "wristwatchspot.com",
-          "type": "blog",
-          "bias": "enthusiast"
-        }
-      ]
-    },
-    {
-      "id": "2026-10-02-xing-bezel-amarelada",
-      "date": "2026-10-02",
-      "kind": "defeito",
-      "tone": "negativo",
-      "brand": "Rolex",
-      "model": "Datejust 41 (luneta canelada aftermarket)",
-      "factory": "Xing (aftermarket)",
-      "title": "Luneta canelada Xing da DJ41 parece amarelada demais",
-      "summary": "Um dono relata que, sob luz externa, a luneta canelada Xing (imitando ouro branco) fica amarela demais, mesmo sem contato com água. A sugestão dos membros foi replaquear.",
-      "catalogRank": null,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://forum.replica-watch.info/threads/11054498/",
-          "title": "Xing bezel on dj41 color is very yellow",
-          "site": "forum.replica-watch.info",
-          "type": "forum",
-          "bias": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "2026-10-02-xingpatrick-atrasos",
-      "date": "2026-10-02",
-      "kind": "fabrica",
-      "tone": "negativo",
-      "brand": "",
-      "model": "",
-      "factory": "Xingpatrick (peças aftermarket)",
-      "title": "Fabricante de lunetas Xingpatrick acumula relatos de atraso e sumiço",
-      "summary": "Um comprador relata 52 dias sem entrega, rastreio ou reembolso de uma encomenda personalizada. Outro membro diz que encomendas cotadas em 4–5 semanas levaram 14, e que o vendedor some com frequência.",
-      "catalogRank": null,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://forum.replica-watch.info/threads/11054494/",
-          "title": "Xingpatrick order dispute — 52 days without delivery or refund",
-          "site": "forum.replica-watch.info",
-          "type": "forum",
-          "bias": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "2026-10-02-hont-alfandega",
-      "date": "2026-10-02",
-      "kind": "fabrica",
-      "tone": "negativo",
-      "brand": "",
-      "model": "",
-      "factory": "(alfândega/logística)",
-      "title": "Retenções na alfândega continuam: pedido devolvido à China após 2 semanas",
-      "summary": "Um comprador relata que o primeiro pedido ficou mais de 2 semanas retido na alfândega e voltou para a China antes de ser reenviado. A Aqua Terra 38 turquesa já está em circulação.",
-      "catalogRank": null,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://forum.replica-watch.info/threads/11054489/",
-          "title": "2nd Order with HONT - Great Experience - Turquoise Aqua Terra",
-          "site": "forum.replica-watch.info",
-          "type": "forum",
-          "bias": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "2026-10-02-vsf-clean-vs3235-dd3285",
-      "date": "2026-10-02",
-      "kind": "comparativo",
-      "tone": "neutro",
-      "brand": "Rolex",
-      "model": "Calibres VS3235 × DD3285 (Datejust / GMT)",
-      "factory": "VSF × Clean",
-      "title": "VS3235 e DD3285 são vistos como equivalentes em estabilidade a longo prazo",
-      "summary": "O tópico concluiu que o VS3235 (VSF) e o DD3285 (Dandong, usado pela Clean) se igualam no timegrapher a longo prazo. Os dois têm os 70h reais de reserva e não usam placas decorativas falsas.",
-      "catalogRank": null,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://forum.replica-watch.info/threads/11054459/",
-          "title": "VS3235 vs DD3285 - Which caliber is proving more stable long term?",
-          "site": "forum.replica-watch.info",
-          "type": "forum",
-          "bias": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "2026-10-02-aqua-terra-38-turquesa-alfandega",
-      "date": "2026-10-02",
-      "kind": "comparativo",
-      "tone": "neutro",
-      "brand": "Omega",
-      "model": "Seamaster Aqua Terra 38 mm (turquesa)",
-      "factory": "",
-      "title": "Aqua Terra 38 turquesa já circula; apreensões na alfândega continuam",
-      "summary": "Um comprador relata a entrega do Aqua Terra 38 turquesa e conta que um pedido anterior ficou mais de 2 semanas retido na alfândega e foi devolvido à China. É sinal de que as apreensões continuam.",
-      "catalogRank": null,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://forum.replica-watch.info/threads/11054489/",
-          "title": "2nd Order with HONT - Great Experience - Turquoise Aqua Terra",
-          "site": "forum.replica-watch.info",
-          "type": "forum",
-          "bias": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "2026-10-01-glidelock-submariner",
-      "date": "2026-10-01",
-      "kind": "defeito",
-      "tone": "negativo",
-      "brand": "Rolex",
-      "model": "Submariner (fecho Glidelock)",
-      "factory": "ARF e outras",
-      "title": "Glidelock das réplicas segue bem pior que o genuíno, mesmo em braceletes caros",
-      "summary": "O acionamento do Glidelock é áspero mesmo em braceletes ARF e 'CNC'. Algumas réplicas usam sapatas de metal onde o genuíno da série 12 usa plástico. O autor detalha a correção por polimento.",
-      "catalogRank": null,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://forum.replica-watch.info/threads/11054402/",
-          "title": "DIY - Submariner Glide-Lock FIX",
-          "site": "forum.replica-watch.info",
-          "type": "forum",
-          "bias": "enthusiast"
-        }
-      ]
-    },
-    {
-      "id": "2026-10-01-arf-submariner-glidelock",
-      "date": "2026-10-01",
-      "kind": "comparativo",
-      "tone": "negativo",
-      "brand": "Rolex",
-      "model": "Submariner (pulseira Glidelock)",
-      "factory": "ARF",
-      "title": "Glidelock de réplica, até em pulseiras ARF, é bem mais áspero que o do genuíno",
-      "summary": "O deslizamento do Glidelock é bem pior que o do genuíno mesmo em pulseiras ARF ou 'CNC' caras; o autor polia trilhos e sapatas para corrigir. Algumas pulseiras de réplica usam sapatas de metal, enquanto o genuíno da série 12 usa plástico.",
-      "catalogRank": null,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://forum.replica-watch.info/threads/11054402/",
-          "title": "DIY - Submariner Glide-Lock FIX",
-          "site": "forum.replica-watch.info",
-          "type": "forum",
-          "bias": "enthusiast"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-30-ppf-5711-sh330-quickset",
-      "date": "2026-09-30",
-      "kind": "defeito",
-      "tone": "negativo",
-      "brand": "Patek Philippe",
-      "model": "Nautilus 5711/1A",
-      "factory": "PPF",
-      "title": "Review oficial do RWI: data da PPF 5711 com SH330 trava no ajuste rápido",
-      "summary": "Na unidade revisada, o ajuste rápido da data enroscava e o número parava com só 2/3 visível na janela. O relógio pesa 120 g contra 131 g do genuíno (rotor sem ouro maciço), tem espiral tradicional (não free-sprung), autonomia medida de 38 h, +8–10 s/d e gravação do fecho mediana.",
-      "catalogRank": 44,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://forum.replica-watch.info/threads/11054329/",
-          "title": "***Official RWI Review*** PPF Patek Philippe Nautilus 5711 with SH330",
-          "site": "forum.replica-watch.info",
-          "type": "forum",
-          "bias": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-30-vsf-dj41-fluted-bezel-altura",
-      "date": "2026-09-30",
-      "kind": "comparativo",
-      "tone": "neutro",
-      "brand": "Rolex",
-      "model": "Datejust 41 (luneta canelada)",
-      "factory": "VSF / ARF",
-      "title": "Luneta canelada da VSF DJ41 V2 parece mais alta que a da ARF V3",
-      "summary": "Um dono das duas versões nota que a luneta canelada da VSF V2 (a nova, mais pesada) parece visivelmente mais grossa que a da ARF V3. Ainda não há medição com paquímetro.",
-      "catalogRank": null,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://forum.replica-watch.info/threads/11054361/",
-          "title": "Im confused I have the Datejust 41 v2 fluted and the bezel looks much thicker than my ARF v3?",
-          "site": "forum.replica-watch.info",
-          "type": "forum",
-          "bias": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-30-vsf-dj41-v2-luneta-canelada",
-      "date": "2026-09-30",
-      "kind": "defeito",
-      "tone": "neutro",
-      "brand": "Rolex",
-      "model": "Datejust 41 canelado (mostrador preto, Oyster)",
-      "factory": "VSF",
-      "title": "Luneta canelada do VSF DJ41 V2 parece mais alta que a do ARF V3",
-      "summary": "Um dono dos dois relógios diz que a luneta canelada do VSF V2, a versão mais nova e pesada, parece visivelmente mais grossa que a do ARF V3, mesmo aprovada no QC. Ninguém mediu com paquímetro ainda.",
-      "catalogRank": null,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://forum.replica-watch.info/threads/11054361/",
-          "title": "Im confused I have the Datejust 41 v2 fluted and the bezel looks much thicker than my ARF v3?",
-          "site": "forum.replica-watch.info",
-          "type": "forum",
-          "bias": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-30-ppf-5711-sh330",
-      "date": "2026-09-30",
-      "kind": "comparativo",
-      "tone": "negativo",
-      "brand": "Patek Philippe",
-      "model": "Nautilus 5711/1A",
-      "factory": "PPF",
-      "title": "Review oficial do RWI: PPF 5711 com SH330 trava no ajuste rápido da data",
-      "summary": "Medidas batem com o genuíno (39,95 mm, 8,33 mm), mas pesa 120 g contra 131 g por não ter rotor de ouro maciço. A regulagem é tradicional, sem free-sprung, e marcou +8 a +10 s/dia com 38 h de reserva. O ajuste rápido da data travava com o número 2/3 visível na janela, e a gravação do fecho é mediana.",
-      "catalogRank": 44,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://forum.replica-watch.info/threads/11054329/",
-          "title": "***Official RWI Review*** PPF Patek Philippe Nautilus 5711 with SH330",
-          "site": "forum.replica-watch.info",
-          "type": "forum",
-          "bias": "enthusiast"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-30-orf-nttd-v2-free-sprung",
-      "date": "2026-09-30",
-      "kind": "comparativo",
-      "tone": "negativo",
-      "brand": "Omega",
-      "model": "Seamaster Diver 300M No Time To Die",
-      "factory": "ORF",
-      "title": "NTTD v2 free-sprung da ORF: muitos defeitos, mas cristal melhor que o da VSF v7",
-      "summary": "O autor desmontou o relógio e o comparou com o genuíno e com a VSF: chamou de \"muitos defeitos\", alguns sem conserto. O cristal abaulado e distorcido ficou quase igual ao genuíno e melhor que o da VSF v7, e a saída sugerida é combinar peças das duas.",
-      "catalogRank": null,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://www.reddit.com/r/RepTime/search.rss?q=release&restrict_sr=on&sort=new&t=month",
-          "title": "r/RepTime (feed RSS) — ORF NTTD v2 free sprung version. Detailed review and disassembling.",
-          "site": "reddit.com",
-          "type": "reddit",
-          "bias": "enthusiast"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-30-smf-speedmaster-clone",
-      "date": "2026-09-30",
-      "kind": "lancamento",
-      "tone": "neutro",
-      "brand": "Omega",
-      "model": "Speedmaster Moonwatch",
-      "factory": "SMF",
-      "title": "Aparece foto de um novo Speedmaster da SMF com movimento clone e submostradores no lugar certo",
-      "summary": "A foto de um revendedor mostra um Speedmaster da SMF com movimento clone e submostradores no espaçamento correto, coisa que o ST19 não permite. Ainda não há review e a novidade não foi confirmada.",
-      "catalogRank": null,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://www.reddit.com/r/RepTime/search.rss?q=release&restrict_sr=on&sort=new&t=month",
-          "title": "r/RepTime (feed RSS) — It appears Necoclock has a picture of the new SMF Speedmaster with clone movement and correct subdial spacing.",
-          "site": "reddit.com",
-          "type": "reddit",
-          "bias": "enthusiast"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-28-mks-ppf-4500v",
-      "date": "2026-09-28",
-      "kind": "comparativo",
-      "tone": "neutro",
-      "brand": "Vacheron Constantin",
-      "model": "Overseas 4500V",
-      "factory": "MKS × PPF",
-      "title": "Overseas 4500V: MKS e PPF corrigem a posição do balanço",
-      "summary": "As duas fábricas passaram a colocar o balanço às 8h, que é a posição correta (antes ficava às 6h). A MKS tem gravações fundas na ponte, e a PPF tem gravações rasas, que parecem impressas, além de fama de muita assistência no movimento.",
-      "catalogRank": null,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://www.susanreviews.com/2026/09/28/vc-4500v-mks-vs-ppf/",
-          "title": "VC 4500V MKS vs PPF",
-          "site": "susanreviews.com",
-          "type": "blog",
-          "bias": "enthusiast"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-28-lichen-126500-bezel",
-      "date": "2026-09-28",
-      "kind": "defeito",
-      "tone": "negativo",
-      "brand": "Rolex",
-      "model": "Daytona 126500 (luneta aftermarket)",
-      "factory": "Li Chen (aftermarket)",
-      "title": "Luneta Li Chen 'corrigida' da 126500 ainda tem erro",
-      "summary": "O triângulo do 110 foi corrigido, mas o traço entre 180 e 200 continua mal posicionado, e a gravação é mais rasa e o preenchimento mais claro que no genuíno. Parte dos membros acha que isso não chega a denunciar o relógio.",
-      "catalogRank": null,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://forum.replica-watch.info/threads/11054160/",
-          "title": "Lichen 126500 \"corrected\" bezel is not correct",
-          "site": "forum.replica-watch.info",
-          "type": "forum",
-          "bias": "enthusiast"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-28-cbd-yachtmaster-rolesium",
-      "date": "2026-09-28",
-      "kind": "lancamento",
-      "tone": "neutro",
-      "brand": "Rolex",
-      "model": "Yacht-Master 40 (híbrido 126622 com visual Rolesium antigo)",
-      "factory": "CBD",
-      "title": "CBD lança Yacht-Master híbrido que não existe no catálogo Rolex",
-      "summary": "É uma caixa 126622 de 40 mm com o visual do antigo Yacht-Master Rolesium e movimento DD3235. Membros acharam impressão, ponteiros e luneta decentes, mas a combinação não corresponde a nenhuma referência genuína, e há suspeita de promoção.",
-      "catalogRank": 23,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://forum.replica-watch.info/threads/11054183/",
-          "title": "CBD Factory Rolex Yachtmaster Rolesium",
-          "site": "forum.replica-watch.info",
-          "type": "forum",
-          "bias": "neutral"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-28-vsf-sub41-mostrador-afundado",
-      "date": "2026-09-28",
-      "kind": "defeito",
-      "tone": "negativo",
-      "brand": "Rolex",
-      "model": "Submariner 41mm",
-      "factory": "VSF",
-      "title": "Depressão no mostrador do VSF Sub 41mm em discussão",
-      "summary": "Um usuário mostra o mostrador afundando junto ao rehaut, algo que o genuíno não teria. Outros acham irrelevante. No RWI, um dono de seis VSF diz que a depressão em volta do eixo central é pior nos VSF do que no genuíno.",
-      "catalogRank": null,
-      "status": "observacao",
-      "sources": [
-        {
-          "url": "https://www.reddit.com/r/RepTime/comments/1wsuij3/.rss",
-          "title": "Dial Dimple on VSF 41mm sub",
-          "site": "reddit.com",
-          "type": "reddit",
-          "bias": "neutral"
-        },
-        {
-          "url": "https://forum.replica-watch.info/threads/rich-submariner.11050731/",
-          "title": "RICH submariner",
-          "site": "forum.replica-watch.info",
-          "type": "forum",
           "bias": "enthusiast"
         }
       ]
